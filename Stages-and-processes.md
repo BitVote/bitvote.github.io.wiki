@@ -5,16 +5,16 @@
 A lot of these points are in fact simultanious.
 
 #### 1: explore how to create it
-This is a matter of figuring out of to fit the scalability, how to get the
+This is a matter of figuring out fitting into scalability problems of ethereum, how to get the
 desired features, like anonymity, delegation, (voted upon)self-modification,
 and interaction with contracts the receive the votes.
 
 It may also involve 'theoretical work'.
 
 Before finalizing how it will work in the live versions, PoC versions
-*should be* live. Even if they possibly do not run on the Ethereum backend yet.
+*should be* live. Although they possibly do not run on the Ethereum backend yet.
 As said, votes on non-serious systems may not be taken seriously. Hopefully we will
-mostly be follow the system.
+mostly follow the system.
 
 Point 4, the '1person &asymp; 1 Identity' this is very important here too.
 
