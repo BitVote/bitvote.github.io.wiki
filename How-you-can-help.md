@@ -16,14 +16,16 @@ Firstly there quite a few things that would benefit Ethereum in general.
   enough. Ethereum contracts, hard wallets, secondary security-oriented computers
   can help.
 
-* Deal with scalability. The numbers of potential voters are staggering.
+* Deal with scalability. The numbers of potential voters are staggering. We're
+  potentially aiming foe everyone, and Ethereum as current cannot deal with it.
+  [It is one of the problems of cryptonomics](https://github.com/ethereum/wiki/wiki/Problems).
 
 * Ethereum contracts in general could be useful to us, because the voting system
-  could talk to anything, and general-public contracts might want general-public
+  could talk to any other contract, and general-public contracts might want general-public
   votes to have some effect. (Although it maybe just be part of decision making)
 
-* Figure out some measures to make votes anonymous and require untestable trust
-  in bribery.
+* Figure out some measures to make votes anonymous, and make bribes/threats/peer pressure unenforcable.
+  This is the main reason elections are anonymous, it is quite important.
 
 We also need:
 
