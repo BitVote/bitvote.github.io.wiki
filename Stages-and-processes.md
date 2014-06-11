@@ -16,7 +16,7 @@ Before finalizing how it will work in the live versions, PoC versions
 As said, votes on non-serious systems may not be taken seriously. Hopefully we will
 mostly be follow the system.
 
-Point 4, the '1person &asymp; 1ID' this is very important here too.
+Point 4, the '1person &asymp; 1 Identity' this is very important here too.
 
 #### 2: create guis (continuous)
 JS Ethereum API calls will be wrapped up into some functions that do stuff for
