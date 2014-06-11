@@ -86,3 +86,5 @@ accounts. A challenge is to make this unlikely to happen and detectable
 * Scalability might be an issue. ([hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) may be able to help, not worked out)
 
 * Security of computers of participants is an issue in everything.
+
+[&rarr; how you can help](https://github.com/arkbg1/BitVote/wiki/How-you-can-help)
