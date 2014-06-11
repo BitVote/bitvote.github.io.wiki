@@ -49,7 +49,7 @@ Perhaps we could become 'a victim of our own success' we should perhaps avoid
 popularizing beyond what a server can handle, if we're still in the stage of
 testing that way.
 
-#### 4: figure out '1 person &asymp; 1 ID'
+#### 4: figure out '1 person &asymp; 1 Identity'
 As said, *many* projects need this. (above i wrote about it)
 
 #### 5: improve security
