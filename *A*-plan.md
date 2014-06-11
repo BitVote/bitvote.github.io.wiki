@@ -16,7 +16,7 @@ but mind that it isnt worked out)
 Likely it will go the DOUG way and add some modifiabilty to the system itself,
 although the security implications are great.
 
-The system will probably also have delegation on it.
+The system will probably also have a delegation feature.
 
 The current idea is that vote topics will control some of the aspects. In essence
 voting for a topic implies you agree with how that vote topic operates. However,
@@ -33,7 +33,7 @@ community. For instance by 'starting early' 'fake versions' that allows people
 to interact with it early, test that a bit by implication. It may also help
 attract developers.
      
-However the initial versions, security will not be very well tested(though 
+However in the initial versions, security will not be very well tested(though 
 learned from), and if a breach is suspected, the resulting votes may be ignored.
 Will attempt to account for them. 
 
@@ -81,7 +81,7 @@ accounts. A challenge is to make this unlikely to happen and detectable
   allow people from that constituancy are accepted. (Note: i suppose currently,
   vote recipient contracts can reject votes, choosing a constituancy)
 
-* Anonymity is not yet solved.
+* How to get anonymity of votes is not yet solved.
 
 * Scalability might be an issue. ([hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) may be able to help, not worked out)
 
