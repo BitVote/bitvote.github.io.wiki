@@ -12,7 +12,7 @@ and interaction with contracts the receive the votes.
 It may also involve 'theoretical work'.
 
 Before finalizing how it will work in the live versions, PoC versions
-*should be* live. Although they possibly do not run on the Ethereum backend yet.
+*should be* live. Although they possibly wont use the Ethereum backend yet.
 As said, votes on non-serious systems may not be taken seriously. Hopefully we will
 mostly follow the system.
 
@@ -39,8 +39,8 @@ work on it. Initially we probably want:
 
 * People with ties to different communities.
 
-* We do not want an overly masculine group. Unfortunately, it seems plainly a
-  fact that it is overwhelmingly men attracted to this stuff. But it is not like
+* We do not want an overly male-dominated group. Unfortunately, it seems plainly a
+  fact that it is overwhelmingly men attracted to new stuff like Ethereum. But it is not like
   women do not care, or do not have useful input, and we do need them.
   
   We do not want it to be 'for nerds'.
