@@ -1,1 +1,1 @@
-[Aaron Bale](https://github.com/BitVote/bitvote.github.io/wiki/User:Aaron_Bale), [talk](https://github.com/BitVote/bitvote.github.io/wiki/User_talk:Aaron_Bale)
+[Aaron Bale](https://github.com/BitVote/bitvote.github.io/wiki/User:Aaron_Bale), [talk page](https://github.com/BitVote/bitvote.github.io/wiki/User_talk:Aaron_Bale)
