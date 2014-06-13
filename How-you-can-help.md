@@ -17,7 +17,7 @@ Firstly there quite a few things that would benefit Ethereum in general.
   can help.
 
 * Deal with scalability. The numbers of potential voters are staggering. We're
-  potentially aiming foe everyone, and Ethereum as current cannot deal with it.
+  potentially aiming for everyone, and Ethereum as current cannot deal with it.
   [It is one of the problems of cryptonomics](https://github.com/ethereum/wiki/wiki/Problems).
 
 * Ethereum contracts in general could be useful to us, because the voting system
