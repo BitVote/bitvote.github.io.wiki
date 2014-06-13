@@ -1,0 +1,9 @@
+[Home](https://github.com/BitVote/bitvote.github.io/wiki/Talk:Home)
+
+[Plan](https://github.com/BitVote/bitvote.github.io/wiki/*A*-plan)
+
+[How you can help](https://github.com/BitVote/bitvote.github.io/wiki/How-you-can-help)
+
+[Stages](https://github.com/BitVote/bitvote.github.io/wiki/Stages-and-processes)
+
+[Users](https://github.com/BitVote/bitvote.github.io/wiki/Users)
