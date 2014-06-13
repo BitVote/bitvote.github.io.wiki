@@ -1,4 +1,4 @@
-[Home](https://github.com/BitVote/bitvote.github.io/wiki/Talk:Home)
+[Home](https://github.com/BitVote/bitvote.github.io/wiki/Home)
 
 [Plan](https://github.com/BitVote/bitvote.github.io/wiki/*A*-plan)
 
