@@ -12,7 +12,7 @@ Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans c
 
 1. DARPA ActiveAuthentication
 
-Reputation Systems?
+#### Reputation Systems?
 
 1. link to vlads summary
 
