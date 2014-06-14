@@ -1,5 +1,7 @@
-On-the-Honor-code vs 1:1ID
+Release client vs PoC1
 
-Non-decentralized vs Decentralized
+* On-the-Honor-code vs 1:1ID
 
-html/javasript vs LLL?
+* Non-decentralized vs Decentralized
+
+* html/javasript vs On Ethereum, and viewed with [bindings like these](https://github.com/ethereum/cpp-ethereum/wiki/PoC-5-JS-Bindings).
