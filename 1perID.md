@@ -15,3 +15,5 @@ Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans c
 Reputation Systems?
 
 1. link to vlads summary
+
+2. [myself(Jasper) have two ideas](https://github.com/o-jasper/pp-rep).. not very far along though!
