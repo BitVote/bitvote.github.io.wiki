@@ -20,5 +20,9 @@ Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans c
 
 2. [myself(Jasper) have two ideas](https://github.com/o-jasper/pp-rep).. not very far along though!
 
+3. [Trustlet.org](http://www.trustlet.org/wiki/Main_Page) has a lot of information.
+
 #### Testing these
 It might be good to have some way to simulate which methods might work. (TODO read about some criterions somewhere)
+
+Trustlet.org has a lot of [suggested data sets](http://www.trustlet.org/wiki/Repositories_of_datasets).
