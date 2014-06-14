@@ -1,4 +1,4 @@
-Scalability is the [No. 1. problem in cryptonomics](https://github.com/ethereum/wiki/wiki/Problems). However, we will be happy if we solve it for just our system aswel.
+Scalability is the [No. 1. problem in cryptonomics](https://github.com/ethereum/wiki/wiki/Problems). However, we will be happy if we solve it for just our system.
 
 ## Key Points of the the Problem
 
