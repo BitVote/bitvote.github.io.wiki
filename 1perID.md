@@ -19,3 +19,6 @@ Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans c
 1. link to vlads summary
 
 2. [myself(Jasper) have two ideas](https://github.com/o-jasper/pp-rep).. not very far along though!
+
+#### Testing these
+It might be good to have some way to simulate which methods might work. (TODO read about some criterions somewhere)
