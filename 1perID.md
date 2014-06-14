@@ -6,6 +6,8 @@ Anonymity: Important; existing election systems have these for a reason. People 
 
 Re-Anonymity: idea of moving account when one has been identified. Might use another method that has this idea not imply.
 
+Note that the 1 person 1 ID is a little like Ethereums mining mechanism in that we want to really look at the best one we can get in the timeframe, not particularly being hung up on a particular one.
+
 #### BioAuthentication?
 
 Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans check eachother who is using double accounts and they apply methods like these.
