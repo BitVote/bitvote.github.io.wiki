@@ -1,6 +1,6 @@
 [Home](https://github.com/BitVote/bitvote.github.io/wiki/Home)
 
-[Plan](https://github.com/BitVote/bitvote.github.io/wiki/*A*-plan)
+[Main Code Plan](https://github.com/BitVote/bitvote.github.io/wiki/*A*-plan)
 
 [How you can help](https://github.com/BitVote/bitvote.github.io/wiki/How-you-can-help)
 
