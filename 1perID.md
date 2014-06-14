@@ -1,12 +1,17 @@
-Honor System POC1
-1. Dont cheat me bro
+**(Early)**
 
-Anonymity
+Honor System POC1, please dont cheat :)
 
-Re-Anonymity
+Anonymity: Important; existing election systems have these for a reason. People might use social pressures with regards who you vote to.
 
-BioAuthentication?
+Re-Anonymity: idea of moving account when one has been identified. Might use another method that has this idea not imply.
+
+#### BioAuthentication?
+
+Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans check eachother who is using double accounts and they apply methods like these.
+
 1. DARPA ActiveAuthentication
 
 Reputation Systems?
+
 1. link to vlads summary
