@@ -1,39 +1,17 @@
-<br />Options:
-<br />
-<br />Network configuration pathway
-<br />I2P like - https://help.ubuntu.com/community/I2P
-<br />
-<br />Browser:
-<br />TOR-like browser? (Firefox mod)
-<br />
-<br />program
-<br />stand alone exe
-<br />
-<br />App layer:
-<br />android twitter app
-<br />iPhone
-<br />
-<br />Plugin Layer:
-<br />TOR browser plugin
-<br />firefox plugin
-<br />chrome plugin
-<br />
-<br />link? layer
-<br />http link?
-<br />magnet link?
-<br />btc link?
-<br />twitter short urls - t.co
-<br />
-<br />Internet layer
-<br />webpage like twitter.com etc
-<br />support website like trendmap.com etc
-<br />
-<br />direct email layer like gmail?
-<br />
-<br />direct SMS layer like twitter app?
-<br />
-<br />AdHoc, White list layer? 
-<br />having advocates request circumvention when a country cuts of the entire internet 
-<br />(bc they are cray cray? <-- technical term)
-<br />
-<br />Fire wall layer? like the Great Firewall of China.
+## Ethereum Browser
+In Ethereum the idea is to have a browser that have an [API interface](https://github.com/ethereum/go-ethereum/wiki/PoC-5-JavaScript-API) to the Ethereum state. In essence websites, using HTML, CSS and JS could make user interfaces. There are some security concerns there still needing addressing.
+
+For instance 'abusive' pages that do not represent the Transactions that are sent well.(for instance [this issue at cpp-ethereum](https://github.com/ethereum/cpp-ethereum/issues/202))
+
+The issue with an Ethereum browser is that it is hard to get a lot of people to change browser. On the other hand, they only need to do so for when they want to do the transaction, but nontheless. Alternatives are:
+
+* Getting existing browsers to support Ethereum. The big disadvantage is that people might passively get a node, and may be passive about changing their software. This is *very* problematic for hard forks, or even hostile attempts at this.
+
+* Making a addon. This has less of a pro-activity issue.
+
+* Having people talk to servers with pubkey encryption, and checking that it is *those* pubkeys being used on Ethereum too. (No [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) between people and Ethereum!)
+
+* Having people login to ser.. **HORRIBLE**
+
+#### Programs can talk to Ethereum too
+This is worth a mention, and it is perfectly fine if people use programs to send transactions to bitvote. Other than what is being done with private keys of users, messages sent by transactions to bitvote should *not* be able to break BitVote.
