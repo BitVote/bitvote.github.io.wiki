@@ -11,7 +11,7 @@ The issue with an Ethereum browser is that it is hard to get a lot of people to 
 
 * Having people talk to servers with pubkey encryption, and checking that it is *those* pubkeys being used on Ethereum too. (No [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) between people and Ethereum!)
 
-* Having people login to ser.. **HORRIBLE**
+* Having people login to ser.. **HORRIBLE** in some fashion, people should have access to what happens on ethereum directly, whenever they wish..
 
 #### Programs can talk to Ethereum too
 This is worth a mention, and it is perfectly fine if people use programs to send transactions to bitvote. Other than what is being done with private keys of users, messages sent by transactions to bitvote should *not* be able to break BitVote.
