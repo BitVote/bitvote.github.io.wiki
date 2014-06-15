@@ -6,7 +6,7 @@ Note that Ethereum contracts themselves already may already have the possibility
 
 ## Brainstorm and potential Solutions
 
-* [Tree Chains](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg04388.html) could use some looking into. That said, i expected to hear more from it if it by now sparkled with people.
+* [Tree Chains](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg04388.html) could use some looking into. That said, i expected to hear more from it by now if it sparkled with people.
 
 * [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html)([reddit thread](http://www.reddit.com/r/ethereum/comments/278i2c/hanging_blocks_an_idea_to_cheaply_get_more/)) The main problem of it is with availability of the data corresponding to the Merkle roots.
 
