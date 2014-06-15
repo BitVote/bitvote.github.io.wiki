@@ -6,4 +6,6 @@
 
 [Stages](https://github.com/BitVote/bitvote.github.io/wiki/Stages-and-processes)
 
+[Third Party](https://github.com/BitVote/bitvote.github.io/wiki/Third-Party)
+
 [Users](https://github.com/BitVote/bitvote.github.io/wiki/Users)
