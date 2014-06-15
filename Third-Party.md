@@ -2,7 +2,7 @@
 <br />
 <br />1. Jasper Fish
 <br />2. Satoshi Ghost - 
-using lotteries to fund democracy  https://docs.google.com/document/d/1ZK08ZYeeXUw8_eqwmETNbHuE0I08_EkyXwm-ZnEXpKs/edit
+Using lotteries to fund democracy  https://docs.google.com/document/d/1ZK08ZYeeXUw8_eqwmETNbHuE0I08_EkyXwm-ZnEXpKs/edit
 <br />3. DownVote / Filtering
 <br />4. 
 <br />5. 
