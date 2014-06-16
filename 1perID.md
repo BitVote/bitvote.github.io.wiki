@@ -12,7 +12,9 @@ Note that the 1 person 1 ID is a little like Ethereums mining mechanism in that 
 
 Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans check eachother who is using double accounts and they apply methods like these.
 
-1. DARPA ActiveAuthentication
+One idea is to 'pulse' this, making people do this at close the same time. This way, attackers who hire people or use computers to fill in i.e. captchas have a peak demand.
+
+(keyword to *maybe* look into DARPA ActiveAuthentication)
 
 #### Reputation Systems?
 
