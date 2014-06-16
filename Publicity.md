@@ -1,3 +1,5 @@
+**Text below is sort-of semi-internal. Feel free to edit above(or below if you are participant)**
+
 Pre-Interview with Chief Communications Office of Ethereum.org - Stephan Tual
 
 
