@@ -12,12 +12,10 @@ Theoretical work and comparing different creating systems for effectivity
 might be useful too. [Here is a starting point](http://www.trustlet.org/wiki/),
 for instance.
 
-#### Deal with scalability.
+#### Deal with [scalability](https://github.com/BitVote/bitvote.github.io/wiki/Scalabilty).
 The numbers of potential voters are staggering. We're
 potentially aiming for everyone, and Ethereum as current cannot deal with it.
 [It is one of the problems of cryptonomics](https://github.com/ethereum/wiki/wiki/Problems).
-
-Note that of course other people are thinking about it too, so it might make sense to just make things and hope it will be fixed. 
 
 #### Figure out anonymity
 Preferably also making bribes/threats/peer pressure unenforcable.
