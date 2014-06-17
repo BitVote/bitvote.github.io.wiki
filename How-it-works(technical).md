@@ -1,7 +1,7 @@
 <a name="top"></a>Frontend &harr; Logic, Bindings code &harr; Backend.
 
 ## Frontend
-The HTML, CSS and Javascript that form the Gui. It is good if the javascript just works if you put the `id=` in thee right places.(i.e. you dont need to write javascript to change the looks)
+The HTML, CSS and Javascript that form the Gui. It is good if the javascript just works if you put the `id=` in the right places.(i.e. you dont need to write javascript to change the looks)
 
 ## Logic, Bindings
 The bindings read from the backend, and turns it into something the Javascript can use.
