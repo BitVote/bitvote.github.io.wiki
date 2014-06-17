@@ -17,7 +17,7 @@ The numbers of potential voters are staggering. We're
 potentially aiming for everyone, and Ethereum as current cannot deal with it.
 [It is one of the problems of cryptonomics](https://github.com/ethereum/wiki/wiki/Problems).
 
-#### Figure out anonymity
+#### Figure out [anonymity](https://github.com/BitVote/bitvote.github.io/wiki/Anonymity)
 Preferably also making bribes/threats/peer pressure unenforcable.
 This is the main reason elections are anonymous, it is quite important.
 
