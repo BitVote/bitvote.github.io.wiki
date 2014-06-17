@@ -1,9 +1,11 @@
 ## Ethereum Browser
-In Ethereum the idea is to have a browser that have an [API interface](https://github.com/ethereum/go-ethereum/wiki/PoC-5-JavaScript-API) to the Ethereum state. In essence websites, using HTML, CSS and JS could make user interfaces. There are some security concerns there still needing addressing.
+In Ethereum the idea is to have a browser that have an [API interface](https://github.com/ethereum/go-ethereum/wiki/PoC-5-JavaScript-API) to the Ethereum state. In essence websites, using HTML, CSS and JS could make user interfaces. There are some security concerns there still needing addressing, like where these files come from and who gets access to data when that happens, also what the javascript does in that regard.(current web being terrible with this regard)
 
-For instance 'abusive' pages that do not represent the Transactions that are sent well.(for instance [this issue at cpp-ethereum](https://github.com/ethereum/cpp-ethereum/issues/202))
+Another security instance is misleading pages that do not represent the Transactions that are sent well.(for instance [this issue at cpp-ethereum](https://github.com/ethereum/cpp-ethereum/issues/202))
 
 The issue with an Ethereum browser is that it is hard to get a lot of people to change browser. On the other hand, they only need to do so for when they want to do the transaction, but nontheless. Alternatives are:
+
+* Running a program that acts as local server, and then pointing your browser at it. I think an early example, is c3d of [projectdouglas](http://projectdouglas.org/).
 
 * Getting existing browsers to support Ethereum. The big disadvantage is that people might passively get a node, and may be passive about changing their software. This is *very* problematic for hard forks, or even hostile attempts at this.
 
