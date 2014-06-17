@@ -11,7 +11,7 @@ and interaction with contracts the receive the votes.
 
 It may also involve 'theoretical work'.
 
-Before finalizing how it will work in the live versions, PoC versions
+Before finalizing [how it will work](https://github.com/BitVote/bitvote.github.io/wiki/How-it-works%28technical%29#top) in the live versions, PoC versions
 *should be* live. Although they possibly wont use the Ethereum backend yet.
 As said, votes on non-serious systems may not be taken seriously. Hopefully we will
 mostly follow the system.
