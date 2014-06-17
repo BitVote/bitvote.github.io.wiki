@@ -1,12 +1,12 @@
-Frontend &harr; Bindings logic &harr; Bindings code &harr; Backend.
+<a name="top"></a>Frontend &harr; Logic, Bindings code &harr; Backend.
 
 ## Frontend
 The HTML, CSS and Javascript that form the Gui. It is good if the javascript just works if you put the `id=` in thee right places.(i.e. you dont need to write javascript to change the looks)
 
-## Bindings logic, Bindings
+## Logic, Bindings
 The bindings read from the backend, and turns it into something the Javascript can use.
 
-The binding logic is like logic the frontend can use, but not specific to either the frontend or aquiring data from the backend.
+The logic is things frontend can use, but not specific to either the frontend or aquiring data from the backend.
 
 ## Backend
 In the end, this is what will use the [PoC javascript bindings](https://github.com/ethereum/cpp-ethereum/wiki/PoC-5-JS-Bindings).
