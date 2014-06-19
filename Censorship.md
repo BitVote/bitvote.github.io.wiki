@@ -1,1 +1,1 @@
-Part of the Initial Agreement
+Summarize discussion/points of (dis)agreement.
