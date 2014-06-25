@@ -1,0 +1,1 @@
+Plan: Setup a Main communications "HeadQuarters" - BitVote HQ - that integrates convergent and divergent communication modalities while both maintaining anonymity to prevent cross-contamination as well as easy VoIP Access to promote social interaction (Also links to github code, reddit points of interest, webIRC + relay bots to  twitters, facebooks, etc.)
