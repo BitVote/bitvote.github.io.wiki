@@ -1,5 +1,8 @@
 Firstly there quite a few things that would benefit Ethereum in general.
 
+#### Edit the wiki/create new pages
+Link your idea/summarize.
+
 ##### [1 person 1 Identity system](https://github.com/BitVote/bitvote.github.io/wiki/1perID)
   
 An approach by me is to go via
