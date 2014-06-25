@@ -16,7 +16,7 @@ One idea is to 'pulse' this, making people do this at close the same time. This 
 
 (keyword to *maybe* look into DARPA ActiveAuthentication)
 
-#### [Reputation Systems](../Reputation-trust-systems)?
+#### [Reputation Systems](../Reputation-and-trust-systems)?
 
 1. [Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit)
 
