@@ -17,5 +17,10 @@ The issue with an Ethereum browser is that it is hard to get a lot of people to 
 
 * Having people login to ser.. **HORRIBLE** in some fashion, people should have access to what happens on ethereum directly, whenever they wish..
 
+### Browser 'as an OS'
+For instance [Firefox OS](https://en.wikipedia.org/wiki/Firefox_OS) is this. This doubles things up unnecessarily, in a sense, but the reason it is interesting is that it gives people standard APIs that are complete. HTML/CSS/JS is a nice, and well-known way to make interfaces. Ethereum provides functionality that doesnt exist yet; -the consensus system-, it could provide tools for other decentralized communication. Both as in sockets, and magnet-link like system. It also provides the opertunity for it to *not* be a walled garden.
+
+An additional advantage of 'browser as OS' is that web pages can interact with programs more smoothly.
+
 #### Programs can talk to Ethereum too
-This is worth a mention, and it is perfectly fine if people use programs to send transactions to bitvote. Other than what is being done with private keys of users, messages sent by transactions to bitvote should *not* be able to break BitVote.
+This is worth a mention, and it is perfectly fine if people use some other program to send transactions.
