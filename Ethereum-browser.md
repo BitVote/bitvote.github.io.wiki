@@ -7,6 +7,8 @@ The issue with an Ethereum browser is that it is hard to get a lot of people to 
 
 * Running a program that acts as local server, and then pointing your browser at it. I think an early example, is c3d of [projectdouglas](http://projectdouglas.org/).
 
+  This can either include the JS Ethereum bindings via `XMLHttpRequest`, or add scripting at the server-side. There are advantages and disadvantages to both.
+
 * Getting existing browsers to support Ethereum. The big disadvantage is that people might passively get a node, and may be passive about changing their software. This is *very* problematic for hard forks, or even hostile attempts at this.
 
 * Making a addon. This has less of a pro-activity issue.
