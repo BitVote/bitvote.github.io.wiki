@@ -26,3 +26,6 @@ One idea is to 'pulse' this, making people do this at close the same time. This 
 It might be good to have some way to simulate which methods might work. (TODO read about some criterions somewhere)
 
 Trustlet.org has [suggested data sets](http://www.trustlet.org/wiki/Repositories_of_datasets).
+
+#### Centralized (ugh) services
+[Estonia has one, apparently](http://www.economist.com/news/international/21605923-national-identity-scheme-goes-global-estonia-takes-plunge?fsrc=scn/tw_ec/estonia_takes_the_plunge), however it is far from the best solution. Although it might bring in information that isnt taken at face value.(just like passports/ID cards might)
