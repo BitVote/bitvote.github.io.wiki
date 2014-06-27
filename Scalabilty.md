@@ -10,6 +10,8 @@ Note that Ethereum contracts themselves already may already have the possibility
 
 * [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html)([reddit thread](http://www.reddit.com/r/ethereum/comments/278i2c/hanging_blocks_an_idea_to_cheaply_get_more/)) The main problem of it is with availability of the data corresponding to the Merkle roots.
 
+* [Aggregate signatures](http://www.reddit.com/r/crypto/comments/291hzz/aggregate_signatures/) could help a lot, incorporating many votes into one.
+
 ## How to Test if Solutions Succeed
 * How it works in theory, and calculating how much space/bandwidth/cpu it takes.
 * How it withstands criticism/potential (technical)attacks.
