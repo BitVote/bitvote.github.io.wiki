@@ -12,9 +12,11 @@ Note that the 1 person 1 ID is a little like Ethereums mining mechanism in that 
 
 Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans check eachother who is using double accounts and they apply methods like these.
 
-One idea is to 'pulse' this, making people do this at close the same time. This way, attackers who hire people or use computers to fill in i.e. captchas have a peak demand.
+#### [Per-location random gathering](http://forum.ethereum.org/discussion/1064/proposal-for-a-1-on-1-identity-system-protocol)
+Using the fact that people cant be in two places at a time, when gathering people check that the others are who they say they are, and indicate that in that system.
 
-(keyword to *maybe* look into DARPA ActiveAuthentication)
+#### Synchronized pulsed computer-hard actions
+Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power.
 
 #### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
 
