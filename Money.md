@@ -1,0 +1,1 @@
+A bitvoter asked - what if money corrupts the system? cant someone just buy enough bitvotes? I think this question warrants discussion if its a legitimate threat to the integrity of the system - Aaron Bale
