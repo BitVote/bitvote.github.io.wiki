@@ -25,4 +25,5 @@ It will have some self-improvement/fixing features. For instance, it will have a
 #### [One-per-ID](https://github.com/BitVote/bitvote.github.io/wiki/1perID)
 Keeps track of identities so that to sufficient certainty each person has one, next to scalability, this is not entirely solved at this point. To large extent it will be its own thing next to bitvote.
 
+##### Overview schematic
 <img src="https://raw.githubusercontent.com/BitVote/bitvote.github.io/master/eth-entity/approach1.png">
