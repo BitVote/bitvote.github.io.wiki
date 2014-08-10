@@ -5,7 +5,11 @@ One approach is to create systems that have a wide range of ability to set funct
 
 1. [Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit)
 
-2. [myself(Jasper) have two ideas](https://github.com/o-jasper/pp-rep) using client-side pathing and showing those paths of reputation to contracts.. not very far along though, just some pathing!
+2. [myself(Jasper) have two ideas](https://github.com/o-jasper/pp-rep) 
+    * Using client-side pathing and showing those paths of reputation to contracts.. not very far along though, just some pathing!
+    * Each person puts up a list of trust, and a merkle root with deposit, the merkle root contains _all_ other people with their trust. You prove a trust in there by merkle path. Anyone can can challenge by:
+       + Getting merkle paths to the incorrect nodes and 
+       + To deal with data availabilty, putting _another_ deposit and merkle root on there, and having that one go unchallenged.
 
 ### On-blockchain vs off-blockchain
 Reputation systems dont necessarily require consensus system, and Ethereum contract execution carries a cost. For this reason it might be useful to have an off-blockchain version. For instance assume reputation system consists of pubkey-signed statements regarding opinions of other entities. In that case you basically find those signed statements in the system, this means you depend on what you find. If you find a statement by Y 'i love X', you cannot necessarily exclude that there is on that says 'i hate X' aswel.
