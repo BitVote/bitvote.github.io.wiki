@@ -1,0 +1,21 @@
+This page is largely basically copied from the [trustlet.org criteria page](www.trustlet.org/wiki/TrustMetricCritera). Not yet convinced the criteria can be applied to any conceivable reputation system.
+
+(TODO define the context better)
+
+**Monotonicity** vouching for others never decreases *any*ones reputation. This one isnt actually good, because it possibly conflicts that vouching should not be used to increase ones' own influence.(TODO refer to a condition that says that)
+
+**Non self-depreciation** vouching for others (by itself) never decreases a nodes' *own* reputation.
+
+**Chains decrease/nonincrease** If there is only one edge from A, and that edge goes to B, then for any node C, f(G,A,C) < f(G,A,B) if decreasing and f(G,A,C) ≤ f(G,A,B) for non-increasing.
+
+**Skepticism** no edge from A to B in G; ¬(A→B) in G &Rarr, then f(G,A,B)<1
+
+**Same connection, same result**(composition) If in both G and G' no paths from A to C other than via b∈B, and &forall;b&isin;B f(G,b,C)=f(G',b,C) and f(G,A,b)=f(G',A,b) then f(G,A,C)=F(G',A,C)
+
+**Same connection, same result, 1 node** If in both G and G' no paths from A to C other than via B and f(G,B,C)=f(G',B,C) and f(G,A,B)=f(G',A,b) then f(G,A,C)=F(G',A,C)
+
+**Self-confidence**; edges to yourself dont matter. G and G' differ only in edges to A then for all b, f(G,A,b)=f(G',A,b)
+
+**Unreachable &Rarr; no trust**
+
+**nonincreasing bottleneck with Omega = ...** TODO
