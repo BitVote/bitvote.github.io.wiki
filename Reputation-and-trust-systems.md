@@ -17,7 +17,7 @@ So off-blockchain reputation systems like that have to figure out how to ensure 
 Hybrid versions are possible too. For instance, to participate you put some asset or ethers at stake in a contract. Then you make those signed statements. The contract can *try* enforce rules about statements, like 'cant add to repute more than 1 person per day', by punishing taking away of the stake in the case two statements are submitted that imply that you violated the rules.
 
 ### Testing these
-It might be good to have some way to simulate which methods might work, or have criteriums/metrics that can be applied. It is preferable if these can be generally be applied to compare approaches apples to apples.
+It might be good to have some way to simulate which methods might work, or have [criteriums/metrics](https://github.com/BitVote/bitvote.github.io/wiki/Reputation-Criteria) that can be applied. It is preferable if these can be generally be applied to compare approaches apples to apples.
 
 Trustlet.org has [suggested data sets](http://www.trustlet.org/wiki/Repositories_of_datasets).
 
