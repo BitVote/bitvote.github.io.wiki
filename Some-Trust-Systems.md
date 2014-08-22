@@ -1,7 +1,9 @@
 TODO figure out which metrics/criteria/properties these have.(might want to give each a code for brevity) Also put equations in and prove it.
 
 ### 'Heat' inspired
-Basically vouching for someone adds a one-way heat conduction. It looks like the relaxation method can solve it.
+Basically vouching for someone adds a one-way heat conduction. It looks like the relaxation method can solve it. Trust toward person k is defined as the limit of t&rarr;&infin; for
+
+&nbsp;&nbsp;T<sub>self</sub>=1, &nbsp;&nbsp;and&nbsp;&nbsp; &part;<sub>t</sub>T<sub>k</sub>=&sum;<sub>i</sub>&alpha;<sub>i-k</sub>(T<sub>i</sub>-T<sub>k</sub>) - &beta;<sub>k</sub>T<sub>k</sub>
 
 ### Weighted Averages
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate.
