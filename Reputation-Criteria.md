@@ -2,7 +2,7 @@ This page is largely basically copied from the [trustlet.org criteria page](www.
 
 (TODO define the context better)
 
-**Monotonicity**(M) vouching for others never decreases *any*ones reputation. This one isnt actually good, because it possibly conflicts that vouching should not be used to increase ones' own influence.(TODO refer to a condition that says that)
+**Monotonicity**(M) vouching for others never decreases *any*ones reputation. This one isnt actually good, because it possibly conflicts that vouching should not be used to increase ones' own influence, which is;
 
 **Non self-depreciation**(NSD) vouching for others (by itself) never decreases a nodes' *own* reputation. Note: lets say you have an opinion and you know a friends opinion. Your own opinions weight may automatically decrease if you tell that of your friend. I.e. it is a sort-of self-depreciation. However, it may still in some cases be beneficial to you.
 
