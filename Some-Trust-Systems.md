@@ -9,7 +9,7 @@ At equilibrium that is **(&beta;<sub>k</sub> + &sum;<sub>i</sub>&alpha;)T<sub>k<
 
 From which it looks like the relaxation method can solve it. TODO does it always converge?
 
-### Weighted Averages
+### Weighted Averages (EDIT: i stupidly forgot about loops)
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate;
 
 **&nbsp;&nbsp;E<sub>k</sub>=(w<sub>k</sub>e<sub>k</sub> + &sum;<sub>i</sub>t<sub>ki</sub>E<sub>i</sub>) / (w<sub>k</sub> + &sum;<sub>i</sub>t<sub>ki</sub>)**
