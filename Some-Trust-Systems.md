@@ -9,6 +9,14 @@ At equilibrium that is **(&beta;<sub>k</sub> + &sum;<sub>i</sub>&alpha;)T<sub>k<
 
 From which it looks like the relaxation method can solve it. TODO does it always converge?
 
+## Tube capacity
+Basically each edge is a tube with one-way valve, with just a capacity, and the total capacity between two points is the reputation.(multiple paths can be used together) Basically, this means it comes down to the chokepoint. Calculating this reputation takes some kind of path-finding-like algorithm.
+
+Could decrease the capacity by an additional factor based on distance, otherwise the approach might carry reputation too far.
+
+### TrustDavis
+[pdf](http://www.cs.ucdavis.edu/%7Edefigued/index_files/trustdavis.pdf), [youtube](http://youtu.be/UXjIl0LZNOY), [slides](https://www.youtube.com/redirect?q=http%3A%2F%2Fwww.slideshare.net%2Faatkin1971%2Ftrustdavis-on-ethereum&redir_token=Vwo3u8zj9xHWvgs3xzYEqBIYE_d8MTQwNjU4MzQ3N0AxNDA2NDk3MDc3). Something like the maximum pay between two points could be taken as the reputation.
+
 ### Weighted Averages (EDIT: i stupidly forgot about loops)
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate;
 
@@ -19,6 +27,3 @@ Of course, it can give any weight to itself, i.e. it can ignore its own friends.
 This approach allows for directly making estimates, as opposed to just having numerical reputations that need interpretation afterward. Note that if there are partisan players they'll go over/below their actual estimate. One big disadvantage is that there is no decrease in estimation 'ability' over a long chain of links, if no-one else votes. For this a variant that keeps track of the actual fraction of weight might be in order.
 
 TODO This could be taken as a reputation by...
-
-### TrustDavis
-[pdf](http://www.cs.ucdavis.edu/%7Edefigued/index_files/trustdavis.pdf), [youtube](http://youtu.be/UXjIl0LZNOY), [slides](https://www.youtube.com/redirect?q=http%3A%2F%2Fwww.slideshare.net%2Faatkin1971%2Ftrustdavis-on-ethereum&redir_token=Vwo3u8zj9xHWvgs3xzYEqBIYE_d8MTQwNjU4MzQ3N0AxNDA2NDk3MDc3). Something like the maximum pay between two points could be taken as the reputation.
