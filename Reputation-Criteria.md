@@ -20,9 +20,9 @@ If in both G and G' no paths from A to C other than via b∈B, and &forall;b&isi
 ##### Same connection, same result, 1 node(SCSR1)
 If in both G and G' no paths from A to C other than via B and f(G,B,C)=f(G',B,C) and f(G,A,B)=f(G',A,b) then f(G,A,C)=F(G',A,C)
 
-##### Self-confidence**(SC)
+##### Self-confidence(SC)
 Edges to yourself dont matter. G and G' differ only in edges to A then for all b, f(G,A,b)=f(G',A,b)
 
-##### Unreachable &Rarr; no trust**(U=>NT)
+##### Unreachable &Rarr; no trust(U=>NT)
 
-##### nonincreasing bottleneck with Omega = ...** TODO
+##### nonincreasing bottleneck with Omega = ... TODO
