@@ -5,8 +5,11 @@ This page is largely basically copied from the [trustlet.org criteria page](www.
 ##### Non self-depreciation (NSD)
 vouching for others (by itself) never decreases a nodes' *own* reputation. Note: lets say you have an opinion and you know a friends opinion. Your own opinions weight may automatically decrease if you tell that of your friend. I.e. it is a sort-of self-depreciation. However, it may still in some cases be beneficial to you. Can be done [after-the-fact](after-the-fact).
 
+##### Self-confidence(SC)
+Edges to yourself dont matter. G and G' differ only in edges to A then for all b, f(G,A,b)=f(G',A,b) Can be done [after-the-fact](after-the-fact).
+
 ##### Skepticism(SKEP)
-No edge from A to B in G; ¬(A→B) in G &Rarr, then f(G,A,B)<1 Can be done [after-the-fact](after-the-fact).
+No edge from A to B in G; ¬(A→B) in G &Rarr, then f(G,A,B)<1
 
 ##### Monotonicity(M)
 Vouching for others never decreases *any*ones reputation. This one isnt actually good, because it possibly conflicts that vouching should not be used to increase ones' own influence, which is;
@@ -19,9 +22,6 @@ If in both G and G' no paths from A to C other than via b∈B, and &forall;b&isi
 
 ##### Same connection, same result, 1 node(SCSR1)
 If in both G and G' no paths from A to C other than via B and f(G,B,C)=f(G',B,C) and f(G,A,B)=f(G',A,b) then f(G,A,C)=F(G',A,C)
-
-##### Self-confidence(SC)
-Edges to yourself dont matter. G and G' differ only in edges to A then for all b, f(G,A,b)=f(G',A,b)
 
 ##### Unreachable &Rarr; no trust(U=>NT)
 
