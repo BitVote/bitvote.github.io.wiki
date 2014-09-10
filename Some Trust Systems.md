@@ -1,5 +1,7 @@
 TODO figure out which metrics/[criteria](Reputation-Criteria)/properties these have.(might want to give each a code for brevity) Also put equations in and prove it.
 
+Note; all reputations here are subjective, i.e. every node has its reputation for other nodes. There is no global reputation.
+
 ### 'Heat' inspired
 Basically vouching for someone adds a one-way heat conduction. toward person **k** is defined as the limit of **t&rarr;&infin;** for
 
@@ -16,6 +18,11 @@ Could decrease the capacity by an additional factor based on distance, otherwise
 
 ### TrustDavis
 [pdf](http://www.cs.ucdavis.edu/%7Edefigued/index_files/trustdavis.pdf), [youtube](http://youtu.be/UXjIl0LZNOY), [slides](https://www.youtube.com/redirect?q=http%3A%2F%2Fwww.slideshare.net%2Faatkin1971%2Ftrustdavis-on-ethereum&redir_token=Vwo3u8zj9xHWvgs3xzYEqBIYE_d8MTQwNjU4MzQ3N0AxNDA2NDk3MDc3). Something like the maximum pay between two points could be taken as the reputation.
+
+## An issue for many concepts: Loops
+Lets say you have some function for assigning reputation to a node, based on edges from already-reputed nodes. Then you have the issue of loops, as you dont know where to start to give reputations.
+
+TODO approaches using the origin node.
 
 ### Weighted Averages (EDIT: i stupidly forgot about loops)
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate;
