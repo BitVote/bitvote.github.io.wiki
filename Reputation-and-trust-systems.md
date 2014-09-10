@@ -2,10 +2,9 @@
 One approach is to create systems that have a wide range of ability to set functions, and then try figure out what parameters/functions actually do well.
 
 #### Ideas
+[List of specific ideas here](Some-Trust-Systems).
 
-1. [Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit)
-
-2. [List here](Some-Trust-Systems)
+[Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit).
 
 ### On-blockchain vs off-blockchain
 Reputation systems dont necessarily require consensus system, and Ethereum contract execution carries a cost. For this reason it might be useful to have an off-blockchain version. For instance assume reputation system consists of pubkey-signed statements regarding opinions of other entities. In that case you basically find those signed statements in the system, this means you depend on what you find. If you find a statement by Y 'i love X', you cannot necessarily exclude that there is on that says 'i hate X' aswel.
