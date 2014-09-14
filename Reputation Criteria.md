@@ -1,4 +1,4 @@
-This page is largely basically copied from the [trustlet.org criteria page](www.trustlet.org/wiki/TrustMetricCritera). Not yet convinced the criteria can be applied to any conceivable reputation system. Or there might be different ways to apply it. [To be applied on these](https://github.com/BitVote/bitvote.github.io/wiki/Some-Trust-Systems)
+This page is largely basically copied from the [trustlet.org criteria page](http://www.trustlet.org/wiki/TrustMetricCritera). Not yet convinced the criteria can be applied to any conceivable reputation system. Or there might be different ways to apply it. [To be applied on these](https://github.com/BitVote/bitvote.github.io/wiki/Some-Trust-Systems)
 
 (TODO define the context better)
 
