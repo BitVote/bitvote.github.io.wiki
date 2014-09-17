@@ -2,6 +2,9 @@
 One approach is to create systems that have a wide range of ability to set functions, and then try figure out what parameters/functions actually do well.
 
 #### Ideas
+
+[Criteria](https://github.com/BitVote/bitvote.github.io/wiki/Reputation-Criteria)
+
 [List of specific ideas here](Some-Trust-Systems).
 
 [Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit).
