@@ -22,7 +22,14 @@ Could decrease the capacity by an additional factor based on distance, otherwise
 ## An issue for many concepts: Loops
 Lets say you have some function for assigning reputation to a node, based on edges from already-reputed nodes. Then you have the issue of loops, as you dont know where to start to give reputations.
 
-TODO approaches using the origin node.
+**Delooping:distance** one approach is to use distance, all edges may one go more distance from the originating node. This node is excessively crude, because it doesnt care about the strength of edges.
+
+**Delooping:keep adding current most reputable**, much less complex. (note: calculation is similar to Dijkstra's pathfinding without final path.)
+
+Basically you have a set of already calculated reputations, **I(t)**, **I(0)=origin** and the rest is the excluded set **E(t)=All &not; I(t)**. Based on the edges from **I(t)**, you calculate the reputations, the one with the highest reputation is added; **add(origin, t) such that **&forall;y&isin;E(t): 
+f<sub>I(t)</sub>(origin, add(t))>f<sub>I(t)</sub>(origin, y)**, and **I(t+1)=I(t) &cup; {add(origin, t)}**
+
+Note that in principle, **add(origin, t+1)> add(origin, t+1)** is a-priory possible.
 
 ### Weighted Averages (EDIT: i stupidly forgot about loops)
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate;
