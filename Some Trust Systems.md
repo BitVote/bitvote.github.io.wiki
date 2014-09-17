@@ -26,7 +26,7 @@ Lets say you have some function for assigning reputation to a node, based on edg
 
 **Delooping:keep adding current most reputable**, much less complex. (note: calculation is similar to Dijkstra's pathfinding without final path.)
 
-Basically you have a set of already calculated reputations, **I(t)**, **I(0)=origin** and the rest is the excluded set **E(t)=All &not; I(t)**. Based on the edges from **I(t)**, you calculate the reputations, the one with the highest reputation is added; **add(origin, t) such that **&forall;y&isin;E(t): 
+Basically you have a set of already calculated reputations, **I(t)**, **I(0)=origin** and the rest is the excluded set **E(t)=All &not; I(t)**. Based on the edges from **I(t)**, you calculate the reputations, the one with the highest reputation is added; **add(origin, t)** such that **&forall;y&isin;E(t): 
 f<sub>I(t)</sub>(origin, add(t))>f<sub>I(t)</sub>(origin, y)**, and **I(t+1)=I(t) &cup; {add(origin, t)}**
 
 Note that in principle, **add(origin, t+1)> add(origin, t+1)** is a-priory possible.
