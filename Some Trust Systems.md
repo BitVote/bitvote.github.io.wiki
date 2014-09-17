@@ -29,7 +29,7 @@ Lets say you have some function for assigning reputation to a node, based on edg
 Basically you have a set of already calculated reputations, **I(t)**, **I(0)=origin** and the rest is the excluded set **E(t)=All &not; I(t)**. Based on the edges from **I(t)**, you calculate the reputations, the one with the highest reputation is added; **add(origin, t)** such that **&forall;y&isin;E(t): 
 f<sub>I(t)</sub>(origin, add(t))>f<sub>I(t)</sub>(origin, y)**, and **I(t+1)=I(t) &cup; {add(origin, t)}**
 
-Note that in principle, **add(origin, t+1)> add(origin, t+1)** is a-priory possible.
+Note that in principle, **f(origin, add(origin, t+1))>f(origin, add(origin, t+1))** is a-priory possible. Likely would be caused by edges **add(origin, t)&rarr;add(origin, t+1)** potentially, this is a self-depreciation issue. Can be fixed <a href="https://github.com/BitVote/bitvote.github.io/wiki/after-the-fact">after-the-fact</a>, computational cost?
 
 ### Weighted Averages (EDIT: i stupidly forgot about loops)
 Basicaly each node has edges and treats them as weights, when reporting a value, it just takes the averages of given values and its own estimate;
