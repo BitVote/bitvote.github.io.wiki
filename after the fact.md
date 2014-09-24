@@ -1,4 +1,4 @@
-Some [criteria](Reputation-Criteria) can be achieved after-the fact. So far these after-the-fact modifications are compatible.
+Some [criteria](Reputation-Criteria) can be achieved after-the fact. So far these after-the-fact modifications are compatible. But the speed of the calculation is also a potential concern.
 
 ##### Non self-depreciation(NSD)
 If a trust metric has self depreciation, this can be removed simply by removing the outward edges of trust recipients. I.e. **H(G,y)={e∈G : origin(e)≠y}** and
