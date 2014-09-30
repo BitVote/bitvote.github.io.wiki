@@ -26,7 +26,7 @@ There are some kinds of them, with suggested names:
   inside it to serve as an asset, and to contain logic as needed for parties to deal
   with the asset.
   
-  Here again, here 
+  Here again, communications relate to self.
 
 **Open functionality**. Is functionality that any account can access. For
 instance, anyone can create new topics in Bitvote. It may be that such
