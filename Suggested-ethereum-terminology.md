@@ -44,3 +44,5 @@ For instance if there is some list and `f(x,e)` with `e` an
 element of the list has to return false for all. Instead of checking, 
 anyone can send a message challenging an `e`, and then the contract
 just checks that one.(Note that the incentives have to be aligned.)
+
+**Wallet contract** any contract that serves to help a person manage his Ethereum accounts.
