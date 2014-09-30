@@ -6,28 +6,41 @@ identifies, and gives abilities other accounts dont get. In a sense it is simula
 positions in human organizations, but it differs in that the account can be an Ethereum
 contract itself, so how it decides to do things can be provably according to some rule.
 
-There are some kinds of them, with suggested names:
+There are some kinds of them, with suggested names, they're not well thought-through yet:
 
 * **Decider position**: a position that establishes 'truths' for the contract.
   The OnePerID is a 'decider' note that it is a gray area OnePerID decides to register
   a person, or whether it says which are one person. The OnePerID changer is
   also one.
 
-* **Function position**: an ethereum contract that does computation for another
+* **Function position**: an ethereum *contract* that does computation for another
   contract, affecting its rules are.
 
-* **Stakeholder position**: for instance in a assurance contract(kickstarter),
+* **Stakeholder position**: for instance in a assurance contract('kickstarter'),
   one is the recipient, and the funders. Similar for escrow, which has a customer,
-  seller, and (likely) a intermediary.
+  seller, and (likely) a intermediary. This one is probably one where it is most 
+  likely that the accounts involved correspond directly to persons.
   
   Here decisions/communications typically relate to itself.
 
-* **Asset position:** is a position that is 'like an asset'. It contains the logic
+* **Asset position**: a position that is 'like an asset'. It contains the logic
   inside it to serve as an asset, and to contain logic as needed for parties to deal
   with the asset.
   
   Here again, communications relate to self.
 
+**Action**;(TODO)
+
 **Open functionality**. Is functionality that any account can access. For
 instance, anyone can create new topics in Bitvote. It may be that such
-interaction immediately creates some reputation etcetera in the system.
+interaction immediately creates some reputation etcetera in the system,
+and it is resilient enough to accept random people.
+
+**Correctness by challengability**: Probably poorly named. Idea to allow
+challenge of some 'truth' to a contract. Typically it makes sense to
+allow anyone to do it.(Open functionality)
+
+For instance if there is some list and `f(x,e)` with `e` an
+element of the list has to return false for all. Instead of checking, 
+anyone can send a message challenging an `e`, and then the contract
+just checks that one.(Note that the incentives have to be aligned.)
