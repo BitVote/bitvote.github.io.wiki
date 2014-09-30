@@ -16,7 +16,7 @@ Note: (by Jasper) i dont see it entering the blockchain easier. Earlier humans c
 Using the fact that people cant be in two places at a time, when gathering people check that the others are who they say they are, and indicate that in that system.
 
 #### Synchronized pulsed computer-hard actions
-Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power.
+Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power. Again: not clear how to get this information on the blockchain.
 
 #### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
 
