@@ -8,13 +8,13 @@ Critical Architecture
 + 1perID (Sybil Security)
   + IDpools
   + BioAuthentication
-   + Finger print
-   + Iris
-   + Kinesthetic (DARPA's Active Authentication Project)
+    + Finger print
+    + Iris
+    + Kinesthetic (DARPA's Active Authentication Project)
   + BioEthic Confidentiality Idea
-   + Lawyer-Client Confidentiality  
-   + Doctor-Patient Confidentiality
-   + Journalist-Source Confidentiality
+    + Lawyer-Client Confidentiality  
+    + Doctor-Patient Confidentiality
+    + Journalist-Source Confidentiality
   + Phones
 
 (NonCritical)
