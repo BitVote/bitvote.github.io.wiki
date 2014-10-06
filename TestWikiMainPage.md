@@ -1,18 +1,27 @@
 # MainPage
 
-Core
-* VoteTime Protocol (SI Unit Definition)
-* Ledger (Decentralization)
+Critical Architecture
++ VoteTime Protocol (SI Unit Definition)
++ Ledger (Decentralization)
   + Ethereum
-    + 1perID (Sybil Security)
-    + IDpools
-    + BioEthic Confidentiality Idea 
-    * Phones
+  + BitCoin SideCoin
++ 1perID (Sybil Security)
+  + IDpools
+  + BioAuthentication
+   + Finger print
+   + Iris
+   + Kinesthetic (DARPA's Active Authentication Project)
+  + BioEthic Confidentiality Idea
+   + Lawyer-Client Confidentiality  
+   + Doctor-Patient Confidentiality
+   + Journalist-Source Confidentiality
+  + Phones
 
-NonCore
-* Additional Tools
-  + Wiki
-  + Demo
-* Usage Cases
-  + BitVoteNet by Pheobus
-  + BitNation by susanne
+(NonCritical)
++ Additional Tools
+ + Wiki
+ + Demo
+ + Jam Sessions
++ Usage Cases
+ + Pheobus' BitVoteNet
+ + BitNation
