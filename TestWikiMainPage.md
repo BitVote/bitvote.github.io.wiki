@@ -9,11 +9,10 @@ Core
     + BioEthic Confidentiality Idea 
     * Phones
 
---NonCore
----Additional Tools
-----Wiki
-----Demo
-----DAO
----Usage Cases
-----Pheobus' BitVoteNet
-----BitNation
+NonCore
+* Additional Tools
+  + Wiki
+  + Demo
+* Usage Cases
+  + BitVoteNet by Pheobus
+  + BitNation by susanne
