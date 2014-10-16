@@ -25,26 +25,21 @@ The system has to be neutral and therefore compatible with existing governments,
 
 Since it works without a central body managing it, its fundamentals function undeterred and everybody has access to all the voting cases, it's completely up to you to interpret the meaning of each result. 
 
-Example:
-
+#### Example:
 If a large number of people use a small amount of voting time on a particular cause, is this more important than a small number of people using a large amount of voting time on a particular cause? It’s up to you to decide, because BitVote won't and can't— its system is compatible, but inherently neutral to subjective analysis.
 
-Examples of usage cases:
-
+#### Examples of usage cases:
 A journalist may use a BitVote to support a claim he's making. A politician may use a BitVote to find out whether an idea he wants to push forward has a lot of support. Occupy could start a BitVote to justify a protest. A Scottish citizen could start a BitVote to back up the Scottish independence referendum. Time Magazine might want to find out what stories the public cares about. Businesses may want to research if a new product is in demand. The usage cases are endless.
 
 Maybe you own a business or NGO? Feel that your community is neglected? Or maybe you're a furious morning paper reader who can't get enough letters to the editorial team? How you use BitVote is up to you!
 
 ### Additional Tools
-
 On top of that, BitVote is also completely neutral but compatible with any third party add-ons. Facebook plugins, tools to make it accessible to the deaf population or applications to analyse the available voting data can be created by voters, app creators, coders, researchers, businesses, and governments or anyone who wishes to do so. You could, for example, write a program – possibly similar to Google Analytics – that can analyse the impact many votes by few people have on a certain case, etc. (see example above)
 
 #### But I don't use the internet that often!
-
 A concern may be that there's a substantial part of the world's population – the elderly, rural tribes or just generally less tech-savvy people – who don't use the internet that often. It is, however, exactly these people that BitVote has the potential to empower. Scarcity of votes – meaning that your vote hours aren't bottomless and thus gain value over time – will allow users to 'save up for something special'. So, although BitVote may be mainly used by activists, journalists or – for the lack of a better general term – 'first-world hobby philosophers', the ones who'll have a great impact on a major issue will in fact be voters who don't use the internet that often! When something extreme happens – imagine someone wanting to go to war – 'less tech-savvy people' will be motivated to vote and will have more impact than 'the first-world hobby philosophers' who have already spent a lot of their votes on smaller issues.
 
 ### Backend aspects
-
 BitVote is collaborating with Ethereum – an initiative to create an open network that uses the block chain technology to encourage the creation of decentralised apps. The great minds at Ethereum have mastered all major aspects on the technical back end of BitVote: vote chain, decentralised system and scalability. A more complicated aspect is the ID system. Proving that there can only be one voter per ID is indeed the biggest challenge, but the team has some suggestions.
 
 ### Sybil Security – How can BitVote make sure there's only one person per ID?
