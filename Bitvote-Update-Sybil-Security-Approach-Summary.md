@@ -14,9 +14,7 @@ Here are the caveats:
 6. BitVote is designed to be self-healing which means that every BitVoter has the opportunity to use their own BitVotes to identify problems, purpose new solutions and help execute updates to the BitVote system, including the 1-per-ID module 
 Here are a few approach plans the team has been speaking about to give you a better idea. Please note that a lot of them are far from ideal as they contradict some of the fundamental principles of BitVote. They are listed here for inspiration – hopefully they will kickstart some thoughts on finding an ideal solution!
 
-### Method 1:
-
-ID Pools
+### Method 1: ID Pools
 Although it's hard to say what technological attacks may be possible in the future, an idea by Vlad Zamfir of Ethereum and Aaron Bale is to work with ID pools. Everybody using BitVote at the same time belongs to such an ID pool and – instead of doing an annoying screen CAPTCHA – would have to do a 'fun test' simultaneously to validate their identity. This could be a (crypto) game, which would normally take about five minutes to play, but would have to be completed in ten minutes. The user thus has enough time to play comfortably, but not enough time to play it on two computers. If everybody in the same ID pool is playing the game simultaneously, the user can be identified as unique but remains anonymous. The chances of manipulating the 1-per-ID system decrease drastically, as even if somebody manages to play the game on two computers (margin of error), there’s no way anybody will manage to play it on three computers, etc thus look limiting the threat
 
 Pros: 
@@ -30,10 +28,7 @@ Cons:
 * Existing technology would have to be adapted to work for games, which require a constant input. At the moment it only works for a fixed input. This takes time and is also expensive.
 * Technophobes might get annoyed because they don’t enjoy playing games.
 
-### Method 2:
-
-ID through reputation
-
+### Method 2: ID through reputation
 This system would only be used to get the project started and test the user experience, as it contradicts the fundamental principles of BitVote. The system would learn user traits and behaviour, for example how many Facebook friends or Twitter accounts they have.
 
 Pros:
@@ -46,9 +41,7 @@ Cons:
 
 * It can be manipulated
 
-### Method 3
-
-Active Authentication
+### Method 3: Active Authentication
 BehavioSec and DARPA (Defense Research Project Agency) are working on ‘active authentication’, an identification system that goes beyond passwords. Similar to the many twirls on a person’s finger, a user’s ‘keyboard style’ can be identified as unique. Nobody types at the same speed or moves the mouse in exactly the same way when connected with other variables, such as how your eyes track the screen and usage statistics. This way, the system could identify a user’s uniqueness ‘in the background’, without the use of a password.  Here’s a video for further clarification: http://www.youtube.com/watch?v=fgNpOzvwOiU
 
 Pros:
@@ -62,10 +55,7 @@ Cons:
 
 * We’re making the computer aware of who’s at the keyboard, again a concern might be that the machine is ‘stalking users’. This information doesn’t have to be stored though.
 
-### Method 4
-
-Oath of Confidentiality
-
+### Method 4: Oath of Confidentiality
 There is a way to legally prove that a person is authentic yet anonymous. Doctors, legal workers and journalists use it to validate that information has been received by a real person but the identity of this person has to be protected. This is done by a ‘trusted authenticator’ who has access to information that identifies the individual who needs to be protected as unique. The ‘authenticator’ abides by an oath of confidentiality to ensure that the information is not disclosed.
 Example: http://www.doctorswithoutborders.org/
 
@@ -78,8 +68,7 @@ Cons:
 * A human being would have to be trusted to validate the identity without disclosing information. Manipulation is thus a risk.
 * The authenticator could decide to stop protecting the confidential information for a variety of reasons. For example, a moral obligation to expose a wrongdoing might override the oath of confidentiality. 
 
-### Method 5
-Google+ ‘Real Name’ Policy 
+### Method 5: Google+ ‘Real Name’ Policy 
 Google+ aims to maintain that profiles are for individual people. Users are encouraged to use their real names, those names can only be changed a limited number of times and ‘pretending to be someone else’ could have your profile suspended. Google’s interest in identifying unique users could be combined with BitVote’s to create a stronger system. See here for more information:
 http://support.google.com/plus/bin/answer.py?hl=en&answer=1228271
 
@@ -89,9 +78,7 @@ Pros:
 Cons: 
 * In the wake of massive privacy violations by big corporations, Google’s trustworthiness might be questioned by some BitVote users
 
-### Method 6
-Validation through SIMcards
-
+### Method 6: Validation through SIMcards
 Everybody has to register a SIMcard before using it and the chances of someone having more than two phones is relatively low. Even if many SIMcards are acquired specifically to manipulate a BitVote, the demographics – i.e. a million votes from China on an obviously favourable cause – could indicate fraudulent behaviour. 
 
 Pros:
