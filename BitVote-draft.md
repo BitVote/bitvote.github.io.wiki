@@ -33,10 +33,7 @@ BitVote doesn't need to know who you are. The only information it needs to verif
 
 Since it works without a central body managing it, its fundamentals function undeterred and everybody has access to all the voting cases, it's completely up to you to interpret the meaning of each result. 
 
-
-#### Example:
-
-If a large number of people use a small amount of voting time on a particular cause, is this more important than a small number of people using a large amount of voting time on a particular cause? It’s up to you to decide, because BitVote won't and can't— its system is compatible, but inherently neutral to subjective analysis.
+For example, if a large number of people use a small amount of voting time on a particular cause, is this more important than a small number of people using a large amount of voting time on a particular cause? It’s up to you to decide, because BitVote won't and can't— its system is compatible, but inherently neutral to subjective analysis.
 
 
 
