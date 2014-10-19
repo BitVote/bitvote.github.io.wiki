@@ -13,7 +13,9 @@ All you'll need is your body and any device that connects to the internet, a lin
 
 *Vote with your life!*
 
-You can start your own BitVote by adding your own link to a cause or join an ongoing BitVote for a link that already exists on BitVote and allocate actual days, hours and minutes to it. Measured from the time you register to the time you vote, you'll earn vote hours you can dedicate to as many causes as you want. Every voter earns 24 vote hours a day simply by being signed up to the system, which means that if you don’t spend any, you’ll have 9000 vote hours after being registered for one year. These vote hours can be spent as you like, depending on how important each cause is to you. If you registered a year ago, you could allocate 6 months to your sister's girls scout fundraiser and 6 months to the stop the conflict in Gaza petition. Or a whole year to the fundraiser. Or 11 months to Gaza and 1 month to the fundraiser. Or you could save up your vote time for when something more important comes along. You can decide how to use your ‘life currency’ as BitVotes.
+You can start your own BitVote by adding your own link to a cause or join an ongoing BitVote for a link that already exists on BitVote and allocate actual days, hours and minutes to it. Measured from the time you register to the time you vote, you'll earn vote hours you can dedicate to as many causes as you want. 
+
+Every voter earns 24 vote hours a day simply by being signed up to the system, which means that if you don’t spend any, you’ll have 9000 vote hours after being registered for one year. These vote hours can be spent as you like, depending on how important each cause is to you. If you registered a year ago, you could allocate 6 months to your sister's girls scout fundraiser and 6 months to the stop the conflict in Gaza petition. Or a whole year to the fundraiser. Or 11 months to Gaza and 1 month to the fundraiser. Or you could save up your vote time for when something more important comes along. You can decide how to use your ‘life currency’ as BitVotes.
 
 
 ### The Core Architecture – Fundamentally functioning forever!
@@ -39,7 +41,7 @@ For example, if a large number of people use a small amount of voting time on a 
 
 #### Examples of usage cases:
 
-A journalist may use a BitVote to support a claim he's making. A politician may use a BitVote to find out whether an idea he wants to push forward has a lot of support. Occupy could start a BitVote to justify a protest. A Scottish citizen could start a BitVote to back up the Scottish independence referendum. Time Magazine might want to find out what stories the public cares about. Businesses may want to research if a new product is in demand. The usage cases are endless. 
+A journalist may use a BitVote to support a claim he's making. A politician may use a BitVote to find out whether an idea he wants to push forward has a lot of support. Occupy could start a BitVote to justify a protest. A Scottish citizen could start a BitVote to back up the Scottish independence referendum. _Time Magazine_ might want to find out what stories the public cares about. Businesses may want to research if a new product is in demand. The usage cases are endless. 
 
 Maybe you own a business or NGO? Feel that your community is neglected? Or maybe you're a furious morning paper reader who can't get enough letters to the editorial team? How you use BitVote is up to you!
 
