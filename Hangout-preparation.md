@@ -26,6 +26,7 @@ Topics?
   Anonymity can help make sale of vote-time difficult.
 
 * [OneperID](1perID): by far most difficult bit.
+  + Will likely *not* stay the same in use! Has mechanism to change! 
   + 'Bioauthentication': to be honest, how do measurements about someones persons known to the contract?
   + Synchronized pulsed computer-hard actions: do stuff computers have difficulty doing, and a lot of it at a time.
     
