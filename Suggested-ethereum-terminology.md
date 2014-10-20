@@ -28,7 +28,8 @@ There are some kinds of them, with suggested names, they're not well thought-thr
   
   Here again, communications relate to self.
 
-**Action**;(TODO)
+**Action**; sort-of temporary special position(s) towards some goal that is was created for.
+  Likely these will have logic creating limitations towards that goal.
 
 **Open functionality**. Is functionality that any account can access. For
 instance, anyone can create new topics in Bitvote. It may be that such
