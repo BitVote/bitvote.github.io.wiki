@@ -1,4 +1,4 @@
-NOTE: edit this?! feel like i am writing some of this a bit too definitely to encourage discussion/interaction.
+NOTE: edit this agressively?! feel like i am writing some of this a bit too definitely to encourage discussion/interaction.
 
 Topics?
 * Core architecture
@@ -9,7 +9,7 @@ Topics?
   + The users information is largely their concern. I.e. journalism, organizing, discussion, etcetera.
     *However*, we should probably discuss it if it comes up.
 
-# Subtopics
+### Subtopics
 
 * Scalability issues
   + Been assured they're working it in Ethereum itself.
