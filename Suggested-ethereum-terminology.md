@@ -13,7 +13,8 @@ There are some kinds of them, with suggested names, they're not well thought-thr
   also one.
 
 * **Function position**: an ethereum *contract* that does computation for another
-  contract, affecting its rules are.
+  contract, possibly as a way to affect rules.
+  (but could also just for convenience or even efficiency)
 
 * **Stakeholder position**: for instance in a assurance contract('kickstarter'),
   one is the recipient, and the funders. Similar for escrow, which has a customer,
