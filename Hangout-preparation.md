@@ -1,4 +1,4 @@
-NOTE: edit this agressively?! feel like i am writing some of this a bit too definitely to encourage discussion/interaction.
+NOTE: edit this agressively?! Just prepend/append if you dont know how to incorporate. Feel like i am writing some of this a bit too definitely to encourage discussion/interaction.
 
 Topics?
 * Core architecture
@@ -26,3 +26,9 @@ Topics?
   Anonymity can help make sale of vote-time difficult.
 
 * [OneperID](1perID): by far most difficult bit.
+  + 'Bioauthentication': to be honest, how do measurements about someones persons known to the contract?
+  + Synchronized pulsed computer-hard actions: do stuff computers have difficulty doing, and a lot of it at a time.
+    
+    How do you measure the activity?
+  + [Reputation systems](Reputation-and-trust-systems): vouching that other people not-yet have an account to give them an account. Or vouching about a mistake/attack where someone got multiple accounts.
+  + Old-world stuff, i.e. pubkeys on passports.
