@@ -2,7 +2,7 @@
 
 There are over 7 billion people in the world, but only a fraction has direct influence on decisions that affect everyone. So-called ‘concerned citizens’ may like causes on Facebook, whip up a Twitter storm or take part in street protests, but who really listens? Passion is often met with a couldn’t-care-less attitude and absolutely nothing happens in response to these calls. 
 
-BitVote aims to change this by being a neutral tool to access and express public opinion efficiently (in order to avoid ‘astroturfing’ (creating the public impression of support for a campaign)). Each and every viewpoint is given the opportunity to be part of a decentralised, digital ecosystem that transcends all cultural divides and is resistant to human manipulation. Without dictating any ideals whatsoever, it’ll use the internet – a platform the majority can access – to end the marginalisation of voices and involve everyone who cares.
+BitVote aims to change this by being a neutral tool to access and express public opinion efficiently (in order to avoid astroturfing). Each and every viewpoint is given the opportunity to be part of a decentralised, digital ecosystem that transcends all cultural divides and is resistant to human manipulation. Without dictating any ideals whatsoever, it’ll use the internet – a platform the majority can access – to end the marginalisation of voices and involve everyone who cares.
 
 
 ### Inspired by the SOPA blackout
