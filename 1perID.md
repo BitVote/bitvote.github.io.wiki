@@ -4,7 +4,7 @@ Honor System POC1, please dont cheat :)
 
 Anonymity: Important; existing election systems have these for a reason. People might use social pressures with regards who you vote to.
 
-Re-Anonymity: idea of moving account when one has been identified. Might use another method that has this idea not imply.
+Re-Anonymity: idea of moving account when one has been identified.
 
 Note that the 1 person 1 ID is a little like Ethereums mining mechanism in that we want to really look at the best one we can get in the timeframe, not particularly being hung up on a particular one.
 
