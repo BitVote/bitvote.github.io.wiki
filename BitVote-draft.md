@@ -20,7 +20,7 @@ Every voter earns 24 vote hours a day simply by being signed up to the system, w
 
 ### The Core Architecture – Fundamentally functioning forever!
 
-*Decentralised, neutral but compatible... and completely up to you!*
+*Decentralised, neutral but compatible... and up to you to interpret!*
 
 BitVote will work entirely on its own, meaning it's a decentralised system that doesn't need to be managed by a human being. It will use a cryptographic block chain mechanism similar to BitCoin to achieve this (see below for more info). Everybody will have access to the voting history and the coding in order to secure transparency and avoid manipulation. It’s a ‘living system’, so once it’s up and running, it’ll develop by itself and everybody is encouraged to improve it. 
 
