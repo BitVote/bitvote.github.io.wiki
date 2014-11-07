@@ -22,15 +22,4 @@ It might be good to have some way to simulate which methods might work, or have 
 
 Trustlet.org has [suggested data sets](http://www.trustlet.org/wiki/Repositories_of_datasets).
 
-#### Hanging block kindah approach that doesnt work
-Each person puts up a list of trust, and people can submit a merkle root with deposit, the merkle root contains _all_ other people with their trust. Or at least, a deterministic selection. The idea is that you can use merkle paths to show someone is in there, and anyone can can challenge by:
-* Getting merkle paths to the incorrect nodes and 
-* To deal with data availabilty, putting _another_ deposit and merkle root on there, and having that one go unchallenged.
-
-Unfortunately it is completely flawed on the data availability, because the second challenge might not have data available either. The challenges are all indistinguishable, because of uniqueness, only one can be correct. However there seems no way to figure out which, so the approach doesnt seem to work.
-
-A vote isnt suitable like in a 'real' hanging block, but there has to be a list of voters, and it is just about a single persons reputation.
-
-The approach is probably not useless, could take this idea and just strip off all the 'implied reputation' stuff, and have the merkle path just be a 'statement' that the user or others he trusts makes.
-
 **(future expansion?)**
