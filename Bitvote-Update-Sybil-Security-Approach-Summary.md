@@ -14,7 +14,8 @@ Here are the caveats:
 4. There can be more than one method; the combination of multiple techniques can make a stronger system
 5. Users can have options. If method A to verify your identity doesn't suit you, you can use method B, etc.
 6. BitVote is designed to be self-healing which means that every BitVoter has the opportunity to use their own BitVotes to identify problems, purpose new solutions and help execute updates to the BitVote system, including the 1-per-ID module
- 
+7. The method has to be inter-changeable because even if there is a suitable solution to prove 1-per-ID now, this method might not work in the future due to the evolving nature of technology.
+
 Here are a few approach plans the team has been speaking about to give you a better idea. Please note that a lot of them are far from ideal as they contradict some of the fundamental principles of BitVote. They are listed here for inspiration – hopefully they will kickstart some thoughts on finding a perfect solution!
 
 ### Method 1: ID Pools
@@ -100,4 +101,3 @@ Cons:
 
 ### In conclusion.
 Sybil security is a common concern. Banking professionals care a lot about password security protocols, doctors have to pass HIPAA law requirements before disclosing information and security online in general is – as you know – a highly anticipated goal. If you have any ideas or people you could put us in contact with regarding this issue it would be of immense help – not only to BitVote!
-
