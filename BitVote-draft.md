@@ -26,7 +26,9 @@ BitVote will work entirely on its own, meaning it's a decentralised system that 
 
 Everybody must be given an opportunity to use BitVote. The system can't supply rural populations with laptops, but it can make voting so straightforward that anybody who is able to seek out a device with internet access can vote.
 
-BitVote doesn't need to know who you are. The only information it needs to verify is that you are human and that there's only one BitVote ID per person – everything else is completely anonymous. (see below for suggestions on how this could be proven) The system has to be neutral and therefore compatible with existing governments, movements and technologies. The vote hour mechanism ensures that there are a great number of variables to be analysed in a multi-dimensional way, which means that BitVote can be used for a vast variety of projects in a diverse way. 
+Ideally, BitVote doesn't need to know who you are. Complete anonymity is a challenge however, because the system will need some information to identify you as a human being and ensure that there’s only one BitVote ID per person. (see Sybil Security Approach paper for suggestions on how this could be proven) This is something we still need to figure out, your ideas are welcome!
+
+The system has to be neutral and therefore compatible with existing governments, movements and technologies. The vote hour mechanism ensures that there are a great number of variables to be analysed in a multi-dimensional way, which means that BitVote can be used for a vast variety of projects in a diverse way. 
  
 
 ### Usage Cases
