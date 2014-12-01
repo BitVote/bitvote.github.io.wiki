@@ -18,6 +18,9 @@ Using the fact that people cant be in two places at a time, when gathering peopl
 #### Synchronized pulsed computer-hard actions
 Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power. Again: not clear how to get this information on the blockchain.
 
+#### Economic-network based
+[This forum thread](https://forum.ethereum.org/discussion/1598/basic-income-circles-reputation-market-based-approach-to-solve-the-identity-problem-sybil-attacs). Don't know if anything there works, probably not, but there is a space to explore.
+
 #### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
 
 1. [Vlads Reputation System](https://docs.google.com/file/d/0B5ir3iQlolAhdkU4Y0VEa1ZOcmc/edit)
