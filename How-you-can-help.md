@@ -16,9 +16,7 @@ might be useful too. [Here is a starting point](http://www.trustlet.org/wiki/),
 for instance.
 
 ##### Deal with [scalability](https://github.com/BitVote/bitvote.github.io/wiki/Scalabilty).
-The numbers of potential voters are staggering. We're
-potentially aiming for everyone, and Ethereum as current cannot deal with it.
-[It is one of the problems of cryptonomics](https://github.com/ethereum/wiki/wiki/Problems).
+Ethereum seems to have made a lot of progress. [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) are independently useful, though some security is limit.(not implemented yet)
 
 ##### Figure out [anonymity](https://github.com/BitVote/bitvote.github.io/wiki/Anonymity)
 Preferably also making bribes/threats/peer pressure unenforcable.
@@ -35,23 +33,20 @@ enough. Ethereum contracts, hard wallets, secondary security-oriented computers
 can help.
 
 ### We also need:
+We have a [bitvote project](https://github.com/BitVote/bitvote/), it has an PoC6 JS/HTML interface, some testing and the contracts. 
 
-* **The contracts themselves**. These consist of:
-   + The bitvote contract itself, which keeps track of voting power.
-   + 'Recipient' contracts, could be as simple as just a counter and a page
-     stating a desire, or as complex as giving each voter a maximum, and doing
-     all sorts of Ethereum stuff based on votes.
+* Contracts needs to be in better language(version), that can pick apart slots easier. Possibly a rewrite. Also deeper testing(static, fuzz-testing), but rewrite using a better language(version) file.
 
-* **Frontends**, GUIs, the JS api, and . Preferably simple, and with a way to create a page for it
-  with putting things with the right `id` in places.
+* JS api could be better, particularly the organization of how the gui is created.
+  
+  Perhaps testing could be through 'simulated inputs' of the gui.
 
-  Code to handle the gui largely already exists.
+* Could be made clearer how the gui is put together, so people can make just the CSS/HTML with correct `id="..."`, and the javascript figures it out. Largely it should be nice already, but needs some documentation to be used like that.
 
-* **Different and nice html+css guis**, catering to different crowds, and a way
-  that it is clear what it is.
+Feel free to leave [an issue](https://github.com/arkbg1/BitVote/) if you
+have good ideas or are working on one of them.
+
+Other:
 
 * **Figure out if we can create constituancies**, so that local issues dont get
   affected by people with no connection.
-
-Feel free to leave [an issue](https://github.com/arkbg1/BitVote/issues) if you
-have good ideas or are working on one of them.
