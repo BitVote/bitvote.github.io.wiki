@@ -4,16 +4,7 @@ Firstly there quite a few things that would benefit Ethereum in general.
 Link your idea/summarize.
 
 ##### [1 person 1 Identity system](https://github.com/BitVote/bitvote.github.io/wiki/1perID)
-  
-An approach by me is to go via
-[a reputation system](https://github.com/o-jasper/pp-rep) where each
-participant indicates how much they repute some others. Replace 'repute' with
-'consider it to have one ID'. It will likely need other mechanisms to 
-reinforce it.
-
-Theoretical work and comparing different creating systems for effectivity
-might be useful too. [Here is a starting point](http://www.trustlet.org/wiki/),
-for instance.
+The problem we are least sure about if we can solve it. Help here is particularly appreciated!
 
 ##### Deal with [scalability](https://github.com/BitVote/bitvote.github.io/wiki/Scalabilty).
 Ethereum seems to have made a lot of progress. [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) are independently useful, though some security is limit.(not implemented yet)
