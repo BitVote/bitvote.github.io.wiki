@@ -4,7 +4,7 @@
 
 [Main Code Plan](https://github.com/BitVote/bitvote.github.io/wiki/*A*-plan)
 
-[Pledges](https://github.com/BitVote/bitvote.github.io/wiki/Pledge)
+<!--[Pledges](https://github.com/BitVote/bitvote.github.io/wiki/Pledge)-->
 
 [Stages](https://github.com/BitVote/bitvote.github.io/wiki/Stages-and-processes)
 
