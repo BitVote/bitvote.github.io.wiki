@@ -4,7 +4,7 @@ The 1 person 1 ID is a little like Ethereums mining mechanism in that we want to
 
 It needs to have few enough 'doubly counted people' so it doesnt significantly affect any votes.
 
-#### Economic-network based
+### Economic-network based
 [This forum thread](https://forum.ethereum.org/discussion/1598/basic-income-circles-reputation-market-based-approach-to-solve-the-identity-problem-sybil-attacs). Don't know if anything there works, probably not, but there is a space to explore.
 
 ### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
