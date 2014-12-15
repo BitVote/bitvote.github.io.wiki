@@ -7,7 +7,7 @@ Basically vouching for someone adds a one-way heat conduction. toward person **k
 
 **&nbsp;&nbsp;T<sub>self</sub> &equiv; 1**, &nbsp;&nbsp;and&nbsp;&nbsp; **&part;<sub>t</sub>T<sub>k</sub>=&sum;<sub>i</sub>&alpha;<sub>i-k</sub>(T<sub>i</sub> - T<sub>k</sub>) - &beta;<sub>k</sub>T<sub>k</sub>**
 
-At equilibrium that is **(&beta;<sub>k</sub> + &sum;<sub>i</sub>&alpha;)T<sub>k</sub> = &sum;<sub>i</sub>&alpha;T<sub>i</sub>** making a large set of linear equations.
+At equilibrium that is **(&beta;<sub>k</sub> + &sum;<sub>i</sub>&alpha;)T<sub>k</sub> = &sum;<sub>i</sub>&alpha;T<sub>i</sub>** making a large linear equation.
 
 From which it looks like the relaxation method can solve it. TODO does it always converge?
 
