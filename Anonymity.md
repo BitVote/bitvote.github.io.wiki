@@ -17,5 +17,5 @@ You might want to interpret the votes, i.e. did many people vote or did a few vo
 
 But getting at this information may hurt anonymity.
 
-#### A really low tech-approach
+#### Vote-mixing: low tech approach
 One low-tech approach is just putting in votes, and then redistributing to a list of intermediate accounts. It is then not known who controls the different accounts, list creators know something, depending on how the list is created. Perhaps there is even a way to obviate knowledge completely.(no way to disallow trading afaik) However, it seems like in this approach, votes are sellable.
