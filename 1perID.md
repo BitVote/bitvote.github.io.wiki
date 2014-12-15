@@ -1,8 +1,10 @@
 *Initially*, in the test system, it is on the honor system.
 
-The 1 person 1 ID is a little like Ethereums mining mechanism in that we want to really look at the best one we can get in the timeframe, not particularly being hung up on a particular one.
+The 1 person 1 ID is a little like Ethereums mining mechanism in that we want to really look at the best one we can get in the timeframe, not particularly being hung up on a particular one. It is different in that changing the OnePerID doesnt require a 'hard fork'. However, such a decision *also* needs to be decentralized; if it is a for instance delegative vote,(likely) it has to take enough votes such that an attacker has no chance to change the OnePerID in his favor.
 
-It needs to have few enough 'doubly counted people' so it doesnt significantly affect any votes.
+It needs to have few enough 'multiply counted people' so it doesnt significantly affect any votes.
+
+Note that for some of these, if non-people from attackers get an ID, they attacker may get more power to add more non-people. I.e. it stays working because it is working, and it has to keep attackers away from tipping points.
 
 ### Economic-network based
 [This forum thread](https://forum.ethereum.org/discussion/1598/basic-income-circles-reputation-market-based-approach-to-solve-the-identity-problem-sybil-attacs). Don't know if anything there works, probably not, but there is a space to explore.
