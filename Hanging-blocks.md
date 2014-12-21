@@ -5,6 +5,7 @@ Note that the way hanging blocks work isnt really explained here, see that link.
 Pros:
 * On-hanging block activity doesnt cost gas.
 * Operations not available on ethereum can be implemented natively. (But they *also* need to be implemented in the Hanging-blocks-managing contract on Ethereum, so they can be audited, but that only needs to wrong if a block is invalid.)
+
 Cons:
 * Data availability problem.
 * more complex.
