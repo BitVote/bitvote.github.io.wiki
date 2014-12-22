@@ -12,6 +12,8 @@ Note that for some of these, if non-people from attackers get an ID, they attack
 ### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
 Basically, people are indicated by other people to be persons, and once they have enough reputation, can indicate more people.
 
+Note that if a lot of it is public, these could have a Facebook-like effect of mapping relationships of people. It is preferable to avoid that as much as possible.
+
 #### BioAuthentication?
 Note: (by Jasper) i dont see it entering the blockchain easily. Possibly humans already in the system could look at identifying physical aspects of humans.
 
