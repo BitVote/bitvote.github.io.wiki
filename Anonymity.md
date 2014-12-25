@@ -8,7 +8,7 @@ Coins like [Zerocoin](http://zerocoin.org/), cryptonote use zero knowledge proof
 ### Kinds of anonymity in Bitvote
 1. **Privacy of votes**; the inability of external viewers to determine what a Bitvote account voted for.
 2. **Non-logical-connectability-of-votes**; inability to logically connect that if-you-vote-for-this-you-get-money. (1) might not entirely cover it. Or, inability prove you voted some way, even if you wanted too.
-3. **Anonymity of accounts**, whether your person can be tied to a particular Bitvote account. I think it is unlikely we will have this, given that [OnePerID](1PerID) is already hard enough.
+3. **Anonymity of accounts**, whether your person can be tied to a particular Bitvote account. I think it is unlikely we will have this, given that [OnePerID](OnePerID) is already hard enough.
 
 'Low tech' cryptography made out of well-known cryptographic functions are preferable, although technical aspects also matter.
 
