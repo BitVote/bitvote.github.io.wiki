@@ -72,5 +72,4 @@ The value of votes is derived from scarcity, so if anybody is able to double the
 
 In order for BitVote to be honest and decentralised it will work on a cryptographic block chain, which can be defined as 'a distributed append-only database'. BitCoin was the first system to use a database that was provably append-only, but recently initiatives such as Ethereum are embracing the technology to encourage its use for non-currency applications. Unlike a normal database, where you can put something on it and then simply take it away again, a block chain is a database that you can only add to. This means that there is a history that cannot be deleted and 'a current state' – in BitVote’s case this would be all the links and votes at a current time. No central system can or should oversee it, which means it can’t hide any information and ensures it’s trustworthy. 
 
-#### Scalability
-Since BitVote aims to potentially involve everybody, it has to work for a large amount of voters. …to be continued
+
