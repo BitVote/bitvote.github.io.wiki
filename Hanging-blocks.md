@@ -2,11 +2,11 @@
 
 Note that the way hanging blocks work isnt really explained here, see that link. In short, a better name might have been 'auditable blocks', if the data of an invalid block is available, you can prove the block invalid. Pros/cons:
 
-Pros:
+**Pros:**
 * On-hanging block activity doesnt cost gas.
 * Operations not available on ethereum can be implemented natively. (But they *also* need to be implemented in the Hanging-blocks-managing contract on Ethereum, so they can be audited, but that only needs to wrong if a block is invalid.)
 
-Cons:
+**Cons:**
 * Data availability problem.
 * more complex.
   + Need separate implementation of communications for creating blocks.
