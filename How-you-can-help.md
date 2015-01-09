@@ -7,7 +7,7 @@ Link your idea/summarize.
 The problem we are least sure about if we can solve it. Help here is particularly appreciated!
 
 ##### Deal with [scalability](Scalability).
-Ethereum seems to have made a lot of progress. [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) are independently useful, though some security is limit.(not implemented yet)
+The ability to deal with many voters.
 
 ##### Figure out [anonymity](Anonymity)
 Preferably also making bribes/threats/peer pressure unenforcable.
