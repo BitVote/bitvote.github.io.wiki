@@ -12,3 +12,5 @@ Cons:
   + Need separate implementation of communications for creating blocks.
 
 If the hanging blocks arent designed particularly to have contracts like Ethereum, DApps need to be specially made for them. So it could be advantageous to figure out how to make a hanging blocks system that works the exact same way as Ethereum.
+
+One place it might be developed is [a repo i have for some merkle tree stuff](https://github.com/o-jasper/merkletree), however, more likely a Patricia tree -based approach is better.
