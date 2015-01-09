@@ -3,13 +3,13 @@ Firstly there quite a few things that would benefit Ethereum in general.
 #### Edit the wiki/create new pages
 Link your idea/summarize.
 
-##### [1 person 1 Identity system](https://github.com/BitVote/bitvote.github.io/wiki/1perID)
+##### [1 person 1 Identity system](OneperID)
 The problem we are least sure about if we can solve it. Help here is particularly appreciated!
 
-##### Deal with [scalability](https://github.com/BitVote/bitvote.github.io/wiki/Scalabilty).
+##### Deal with [scalability](Scalability).
 Ethereum seems to have made a lot of progress. [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html) are independently useful, though some security is limit.(not implemented yet)
 
-##### Figure out [anonymity](https://github.com/BitVote/bitvote.github.io/wiki/Anonymity)
+##### Figure out [anonymity](Anonymity)
 Preferably also making bribes/threats/peer pressure unenforcable.
 This is the main reason elections are anonymous, it is quite important.
 
