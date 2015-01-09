@@ -10,7 +10,7 @@ Note that Ethereum contracts themselves already may already have the possibility
 
 * [Tree Chains](https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg04388.html) could use some looking into. That said, i expected to hear more from it by now if it sparkled with people. (TODO apparently more information came out?)
 
-* [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html)([reddit thread](http://www.reddit.com/r/ethereum/comments/278i2c/hanging_blocks_an_idea_to_cheaply_get_more/)) The main problem of it is with availability of the data corresponding to the Merkle roots. ([a merkle tree implementation](https://github.com/o-jasper/merkletree))
+* [Hanging blocks](http://o-jasper.github.io/blog/2014/06/03/hanging_blocks.html)([reddit thread](http://www.reddit.com/r/ethereum/comments/278i2c/hanging_blocks_an_idea_to_cheaply_get_more/))([on this wiki](Hanging-blocks)) The main problem of it is with availability of the data corresponding to the Merkle roots. ([a merkle tree implementation](https://github.com/o-jasper/merkletree))
 
 * [Aggregate signatures](http://www.reddit.com/r/crypto/comments/291hzz/aggregate_signatures/) could help a lot, incorporating many votes into one. Improves-by-a-factor, not inherencly.
 
