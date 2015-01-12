@@ -10,6 +10,7 @@ Note that the way hanging blocks work isnt really explained here, see that link.
 * Data availability problem.
 * more complex.
   + Need separate implementation of communications for creating blocks.
+* Needs 'servicers' that create the blocks, needs people auditing it.
 
 If the hanging blocks arent designed particularly to have contracts like Ethereum, DApps need to be specially made for them. So it could be advantageous to figure out how to make a hanging blocks system that works the exact same way as Ethereum.
 
