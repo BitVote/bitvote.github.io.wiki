@@ -8,9 +8,9 @@ Note that the way hanging blocks work isnt really explained here, see that link.
 
 **Cons:**
 * Data availability problem.
-* more complex.
-  + Need separate implementation of communications for creating blocks.
+* more complex; need separate implementation of communications for creating blocks.
 * Needs 'servicers' running software that create the blocks, and audit it.
+* Slower, need to wait on anti-nonavailability votes(/other) need to wait to see if blocks are not invalidated.
 
 If the hanging blocks arent designed particularly to have contracts like Ethereum, DApps need to be specially made for them. So it could be advantageous to figure out how to make a hanging blocks system that works the exact same way as Ethereum.
 
