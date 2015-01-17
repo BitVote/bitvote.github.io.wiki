@@ -19,3 +19,6 @@ But getting at this information may hurt anonymity.
 
 #### Vote-mixing: a low tech approach
 One low-tech approach is just putting in votes, and then redistributing to a list of intermediate accounts. It is then not known who controls the different accounts, list creators know something, depending on how the list is created. Perhaps there is even a way to obviate knowledge completely.(no way to disallow trading afaik) However, it seems like in this approach, votes are sellable.
+
+#### Other
+["Secret Sharing DAOs: The Other Crypto 2.0"](https://blog.ethereum.org/2014/12/26/secret-sharing-daos-crypto-2-0/) by Vitalik
