@@ -9,6 +9,7 @@ Coins like [Zerocoin](http://zerocoin.org/), cryptonote use zero knowledge proof
 1. **Privacy of votes**; the inability of external viewers to determine what a Bitvote account voted for.
 2. **Non-logical-connectability-of-votes**; inability to logically connect that if-you-vote-for-this-you-get-money. (1) might not entirely cover it. Or, inability prove you voted some way, even if you wanted too.
 3. **Anonymity of accounts**, whether your person can be tied to a particular Bitvote account. I think it is unlikely we will have this, given that [OnePerID](OnePerID) is already hard enough.
+4. **Privacy of links between accounts**. Links between accounts might be used for OnePerID. Really, a lot of the 'value' for 'big data', that we might not want to give out for free, is here.
 
 'Low tech' cryptography made out of well-known cryptographic functions are preferable, although technical aspects also matter.
 
