@@ -14,16 +14,16 @@ Basically, people are indicated by other people to be persons, and once they hav
 
 Note that if a lot of it is public, these could have a Facebook-like effect of mapping relationships of people. It is preferable to avoid that as much as possible.
 
+### Probably not?
+
 #### BioAuthentication?
 Note: (by Jasper) i dont see it entering the blockchain easily. Possibly humans already in the system could look at identifying physical aspects of humans.
 
 #### [Per-location random gathering](http://forum.ethereum.org/discussion/1064/proposal-for-a-1-on-1-identity-system-protocol)
 Using the fact that people cant be in two places at a time, when gathering people check that the others are who they say they are, and indicate that in that system.
 
-### Synchronized pulsed computer-hard actions
-Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power. Again: not clear how to get this information on the blockchain.
-
-[This blog post](https://o-jasper.github.io/blog/quicky/ethereum/2014/12/22/captcha-quicky.html) details a way one might implement captchas.
+#### Synchronized pulsed captchas
+Computer-hard problems like captchas are used to help against sometimes. They are not fool proof. However, if you synchronizedly do it at the same time, it is harder to hire people or computers to emulate it. If we get CPU mining, and someone attacks it but mines outside the pulse, it may show up in a temporary decrease of mining power. [This blog post](https://o-jasper.github.io/blog/quicky/ethereum/2014/12/22/captcha-quicky.html) details a way one might implement captchas.
 
 ### Testing these
 It might be good to have some way to simulate which methods might work. (TODO read about some criterions somewhere)
