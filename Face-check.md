@@ -1,6 +1,6 @@
 # Face check
 
-An idea where every account has some personally identifiable aspects. For instance a mugshot, but could be other things.
+An idea where for [OnePerID](OnePerID) every account has some personally identifiable aspects. For instance a mugshot, but could be other things.
 
 Someone could challenge:
 
