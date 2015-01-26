@@ -1,0 +1,26 @@
+# Face check
+
+An idea where every account has some personally identifiable aspects. For instance a mugshot, but could be other things.
+
+Someone could challenge:
+
+* Person holding the account does not correspond to picture.
+* Picture is not clear enough.
+* Two accounts are infact the same person. (more?)
+
+A video conference, or direct meetup the account shows up, people assess whether the challenge response shows they are indeed that person, if they're indeed the same person, or if the picture has sufficiently improved.
+
+Additionally there would have to be some sort of reputation system that determines how much different votes count.
+
+<img src="http://bitvote.github.io/images/rep_oneperid.svg" width="40%">
+
+## Weaknesses
+It obviously depends on the [reputation system](Reputation-and-trust-systems) staying good, but that is another topic.
+
+Dopelgangers might get mis-flagged now and then. Without three-way checks, they might be able to do many accounts because they can always show up in two.
+
+Clearly, people could have a staff, and use makeup to try cover up, making sure you can always pretend to be any two at the same time. To help counter this, i.e. makeup would have to be disallowed.(i.e. transgenders might not like it) Alternatively, some other means of identification is needed.
+
+Disfigured people might have reasons to dislike it.
+
+Next to having meetups/videochats, another approach is to show up at the door. This might be trickier on attackers, but is also somewhat more invasive, and sometimes people are not at home.
