@@ -23,6 +23,6 @@ Clearly, attackers could hire staff, and use makeup to try cover up, making sure
 
 Disfigured people might have reasons to dislike it.
 
-Next to having meetups/videochats, another approach is to show up at the door. This might be trickier on attackers, but is also somewhat more invasive, and sometimes people are not at home.
+Next to having meetups/videochats, another approach is to show up at the door. This might be trickier on attackers, but is also somewhat more invasive,(particularly knowing-the-address, i mean when visiting they just ring the bell) and sometimes people are not at home.
 
 A disadvantage is that the mugshot removes [anonymity](Anonymity) about who is in the system.
