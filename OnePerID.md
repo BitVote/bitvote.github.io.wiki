@@ -9,10 +9,12 @@ Note that for some of these, if non-people from attackers get an ID, they attack
 ### Economic-network based
 [This forum thread](https://forum.ethereum.org/discussion/1598/basic-income-circles-reputation-market-based-approach-to-solve-the-identity-problem-sybil-attacs). Don't know if anything there works, probably not, but there is a space to explore.
 
-### [Reputation Systems](../wiki/Reputation-and-trust-systems)?
+### [Reputation Systems](Reputation-and-trust-systems)?
 Basically, people are indicated by other people to be persons, and once they have enough reputation, can indicate more people.
 
 Note that if a lot of it is public, these could have a Facebook-like effect of mapping relationships of people. It is preferable to avoid that as much as possible.
+
+[Face check](Face-check), combining a reputation system to see if two people in videochats are the same.
 
 ### Probably not?
 
