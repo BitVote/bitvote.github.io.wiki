@@ -17,10 +17,12 @@ Additionally there would have to be some sort of reputation system that determin
 ## Weaknesses
 It obviously depends on the [reputation system](Reputation-and-trust-systems) staying good, but that is another topic.
 
-Dopelgangers might get mis-flagged now and then. Without three-way checks, they might be able to do many accounts because they can always show up in two.
+Dopelgangers might get mis-flagged now and then. Without three-way checks, they might be able to do many accounts because they can always both show up.
 
-Clearly, people could have a staff, and use makeup to try cover up, making sure you can always pretend to be any two at the same time. To help counter this, i.e. makeup would have to be disallowed.(i.e. transgenders might not like it) Alternatively, some other means of identification is needed.
+Clearly, attackers could hire staff, and use makeup to try cover up, making sure you can always pretend to be any two at the same time. It seems like a really expensive attack to carry out. To help counter this, i.e. makeup would have to be disallowed.(i.e. transgenders might not like it) Alternatively, some other means of identification is needed.
 
 Disfigured people might have reasons to dislike it.
 
 Next to having meetups/videochats, another approach is to show up at the door. This might be trickier on attackers, but is also somewhat more invasive, and sometimes people are not at home.
+
+A disadvantage is that the mugshot removes [anonymity](Anonymity) about who is in the system.
