@@ -4,16 +4,17 @@
 
 ### Relations between accounts (contracts, pubkeys)
 
-**(Special)Position of a contract:** An Ethereum account that the contract especially
-identifies, and gives abilities other accounts dont get. In a sense it is simular to
+**Position of a contract:** An Ethereum account that the contract, and gives abilities other accounts dont get. In a sense it is simular to
 positions in human organizations, but it differs in that the account can be an Ethereum
 contract itself, so how it decides to do things can be provably according to some rule.
 
-There are some kinds of them, with suggested names, they're not well thought-through yet:
+There are some kinds of them, with suggested names. Note that a position can be multiple at a time. They're not well thought-through yet:
+
+**Sole position**: I.e. if there is *one* such position. For instance the contract that controls changing Sole positions are sole positions. The 'Dictator', 'Factfinder' and 'Function' positions are likely sole.
 
 **Dictator position** this one can potentially-completely tell the other contract does. If a person controls what this position says, he has a lot of power. A contract holding this position also has a lot of power, however, it can only act according to its code, and that may not actually give any person power over it. ("Democracy can dictate")
 
-**FactFinding position**: a position that establishes 'truths' for the contract.
+**FactFinder position**: a position that establishes 'truths' for the contract.
   The OnePerID is a 'decider' note that it is a gray area OnePerID decides to register
   a person, or whether it says which are one person. The OnePerID changer is
   also one.(*todo* term suggests doing research too much, it just computes consequences)
