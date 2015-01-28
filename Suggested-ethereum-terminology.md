@@ -1,5 +1,7 @@
 [Here is a reddit post by Dennis McKinnon about it](https://www.reddit.com/r/ethereum/comments/241hup/actions_and_positions/). I hope what is written here is aligned with that. (TODO read and compare again.) These terms are up for discussion.
 
+**Ethereum contract**, basically, one address, either of a private-public keypair, or a contract.
+
 ### Relations between accounts (contracts, pubkeys)
 
 **(Special)Position of a contract:** An Ethereum account that the contract especially
