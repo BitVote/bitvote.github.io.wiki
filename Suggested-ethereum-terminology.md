@@ -9,10 +9,12 @@ contract itself, so how it decides to do things can be provably according to som
 
 There are some kinds of them, with suggested names, they're not well thought-through yet:
 
-**Decider position**: a position that establishes 'truths' for the contract.
+**Dictator position** this one can potentially-completely tell the other contract does. If a person controls what this position says, he has a lot of power. A contract holding this position also has a lot of power, however, it can only act according to its code, and that may not actually give any person power over it. ("Democracy can dictate")
+
+**FactFinding position**: a position that establishes 'truths' for the contract.
   The OnePerID is a 'decider' note that it is a gray area OnePerID decides to register
   a person, or whether it says which are one person. The OnePerID changer is
-  also one.
+  also one.(*todo* term suggests doing research too much, it just computes consequences)
 
 **Function position**: an ethereum *contract* that does computation for another
   contract, possibly as a way to affect rules.
