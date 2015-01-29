@@ -15,7 +15,7 @@ Additionally there would have to be some sort of reputation system that determin
 <img src="http://bitvote.github.io/images/rep_oneperid.svg" width="40%">
 
 ## Weaknesses
-It obviously depends on the [reputation system](Reputation-and-trust-systems) staying good, but that is another topic.
+It obviously depends on the [reputation system](Reputation-and-trust-systems) staying good, but that is another topic. **How to make it work is not well-defined enough.**
 
 **Dopelgangers** might get mis-flagged now and then. Without three-way checks, they might be able to do many accounts because they can always both show up.
 
