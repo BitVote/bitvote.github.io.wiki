@@ -14,7 +14,7 @@ Basically, people are indicated by other people to be persons, and once they hav
 
 Note that if a lot of it is public, these could have a Facebook-like effect of mapping relationships of people. It is preferable to avoid that as much as possible.
 
-[Face check](Face-check), combining a reputation system to see if two people in videochats are the same.
+Hiding secrets "geocaching" could be a form of low level vouching.(and a 'game' that computers cannot play) Another approach is [Face check](Face-check), combining a reputation system to see if two people in videochats are the same, there the conclusion might be longer-range, however.
 
 ### Probably not?
 
