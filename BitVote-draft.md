@@ -7,7 +7,7 @@ BitVote aims to change this by being a neutral tool to access and express public
 
 ### Inspired by the SOPA blackout
 
-All you'll need is your body and any device that connects to the internet, a link to a project you feel strongly about – this can be your little sister's girls scout campaign or a petition to stop the conflict in Gaza – and you're set to cast your vote in a system that doesn’t depend on an elected individual’s power. Inspired by the influence the SOPA blackout (read about it here) had on political decisions made without consulting the people it would affect, BitVote will facilitate an alternative platform for 'distributed governance' in a manner that is compatible with all current systems. 
+All you'll need is your body and any device that connects to the internet, a link to a project you feel strongly about – this can be your little sister's girls scout campaign or a petition to protect net neutrality – and you're set to cast your vote in a system that doesn’t depend on an elected individual’s power. Inspired by the influence the SOPA blackout (read about it [here](http://en.wikipedia.org/wiki/Protests_against_SOPA_and_PIPA)) had on political decisions made without consulting the people it would affect, BitVote will facilitate an alternative platform for 'distributed governance' in a manner that is compatible with all current systems. 
 
 ### How does it work?
 
@@ -15,7 +15,7 @@ All you'll need is your body and any device that connects to the internet, a lin
 
 You can start your own BitVote by adding your own link to a cause or join an ongoing BitVote for a link that already exists on BitVote and allocate actual days, hours and minutes to it. Measured from the time you register to the time you vote, you'll earn vote hours you can dedicate to as many causes as you want. 
 
-Every voter earns 24 vote hours a day simply by being signed up to the system, which means that if you don’t spend any, you’ll have 9000 vote hours after being registered for one year. These vote hours can be spent as you like, depending on how important each cause is to you. If you registered a year ago, you could allocate 6 months to your sister's girls scout fundraiser and 6 months to a petition for net neutrality. Or a whole year to the fundraiser. Or 11 months to net neutrality and 1 month to the fundraiser. Or you could save up your vote time for when something more important comes along. You can decide how to use your ‘life currency’ as BitVotes.
+Every voter earns 24 vote hours a day simply by being signed up to the system, which means that if you don’t spend any, you’ll have 9000 vote hours after being registered for one year. These vote hours can be spent as you like, depending on how important each cause is to you. If you registered a year ago, you could allocate 6 months to your sister's girls scout fundraiser and 6 months to net neutrality. Or a whole year to the fundraiser. Or 11 months to net neutrality and 1 month to the fundraiser. Or you could save up your vote time for when something more important comes along. You can decide how to use your ‘life currency’ as BitVotes.
 
 
 ### The Core Architecture – Fundamentally functioning forever!
@@ -37,7 +37,7 @@ The system has to be neutral and therefore compatible with existing governments,
 
 Since it works without a central body managing it, its fundamentals function undeterred and everybody has access to all the voting cases, it's completely up to you to interpret the meaning of each result. 
 
-For example, if a large number of people use a small amount of voting time on a particular cause, is this more important than a small number of people using a large amount of voting time on a particular cause? It’s up to you to decide, because BitVote won't and can't— its system is compatible, but inherently neutral to subjective analysis.
+For example, if a large number of people use a small amount of voting time on a particular cause, is this more important than a small number of people using a large amount of voting time on a particular cause? It’s up to you to decide, because BitVote won't and can't — its system is compatible, but inherently neutral to subjective analysis.
 
 
 
