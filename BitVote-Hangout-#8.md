@@ -1,3 +1,5 @@
+Show notes for BV#8 - https://www.youtube.com/watch?v=vGlK5fzEuuk
+
 Id like to introduce our newest writer who has asked to be listed by her Nom de Plumb - Juju. 
 
 Todays Hangout will be short, less chitchat and more project update status. 
