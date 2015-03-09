@@ -1,3 +1,7 @@
+Update: https://github.com/BitVote/bitvote.github.io/wiki/BitVote-Hangout-%238
+https://www.youtube.com/watch?v=vGlK5fzEuuk
+
+
 To whom it may concern,
 
 Here's a BitVote update and the low down concerning the Sybil security issue '1-per-ID' aka '1 person per 1 ID'
