@@ -1,0 +1,1 @@
+The concept the of Tax on BitCome - proposed by Josh
