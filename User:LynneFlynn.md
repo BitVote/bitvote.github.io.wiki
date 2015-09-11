@@ -1,1 +1,1 @@
-Ooooh Say can you see? 
+Tax for BitVote? Oh, no. No one wants to pay taxes. People feel that taxation is a penalty to wage earning. We see our taxes taken out every day, but we don't see things like the roads getting repaired or schools given tons of funding, and we DO see it used for lining pockets and cronyism. If any type of tax is incorporated to BitVote Mincome, it should be voluntary, and the funds use should be voted on by those paying into it for whatever social needs come up for consideration. 
